@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>KABINETT Online – Testseite</title>
+<link rel="stylesheet" href="online.css">
+<style>
+  body{margin:0;background:#070b16;color:#f6f2e7;font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+  .zahl{font-size:64px;font-weight:900;color:#e9ca7c;text-align:center}
+  .geheim{font-size:28px;font-weight:800;text-align:center;letter-spacing:.1em}
+  pre{white-space:pre-wrap;font-size:12px;color:#9aa7be}
+  #selbst{padding:16px;font-family:Consolas,monospace;font-size:14px}
+  #selbst .ok{color:#4fd6a0} #selbst .bad{color:#ff5d70}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<div id="selbst" style="display:none"></div>
+
+<script src="config.js"></script>
+<script src="netz.js"></script>
+<script src="lobby.js"></script>
+<script src="installieren.js"></script>
+<script>
+/* ============================================================================
+   Mini-Spiel zum Testen der Online-Schicht:
+   - gemeinsamer Zähler (jeder darf +1)
+   - pro Spieler eine geheime Zahl (nur der Besitzer sieht sie)
+   - Abstimmung: alle gleichzeitig (Host wartet, "Warten auf: ...")
+   ========================================================================== */
+function miniSpiel(){
+  const M = {state: {phase: 'lobby', zaehler: 0, spieler: [], abstimmung: null, rng: 1, seed: 1, ballast: ''}, ansicht: null};
+  // dispatch läuft nur am Host. von = Spieler-ID des Absenders (vom Netz-Layer geliefert)
+  M.dispatch = function(a, von){
+    const s = M.state;
+    switch(a.typ){
+      case 'start':           // a.namen: Namen der online-Spieler
+        s.phase = 'spiel'; s.zaehler = 0;
+        s.spieler = a.namen.map(function(n, i){ return {id: 'p' + i, name: n, geheim: {id: 'g' + i, name: 'Geheimzahl', ziel: String(1000000 + Math.floor(Math.random() * 8999999))}}; });
+        break;
+      case 'plus': s.zaehler += 1; break;
+      case 'ballast': s.ballast = a.text; break;
+      case 'abstimmung': s.abstimmung = a.daten; break;
+    }
+    return s;
+  };
+  M.sichtFuer = function(state, pid){ return KabinettNetz.standardSicht(state, pid); };
+  return M;
+}
+function verbinde(net, M){
+  net.konfig({
+    fuehreAus: function(a, pid){ return M.dispatch(a, pid); },
+    holeZustand: function(){ return M.state; },
+    setzeZustand: function(z){ M.state = z; },
+    sichtFuer: M.sichtFuer
+  });
+  net.onZustand(function(view, meta){ M.ansicht = view; M.meta = meta; if(M.zeichne) M.zeichne(); });
+  net.on('hostzustand', function(){ if(M.zeichne) M.zeichne(); });
+  M.net = net;
+  return M;
+}
+
+/* ---------------------------------------------------------------- Manueller Modus (mehrere Tabs) */
+function manuell(){
+  const net = KabinettNetz, M = verbinde(net, miniSpiel());
+  const app = document.getElementById('app');
+  const kopf = document.createElement('div'); kopf.id = 'kopf';
+  const lobbyBox = document.createElement('div'), spielBox = document.createElement('div');
+  app.appendChild(lobbyBox); app.appendChild(spielBox);
+  KabinettLobby.chatLeiste({net: net}); KabinettLobby.wartenLeiste({net: net});
+  let lobby = null;
+  function sicht(){ return net.istHost() ? net.standardSicht(M.state, net.meineSpielerId()) : M.ansicht; }
+  M.zeichne = function(){
+    const v = sicht();
+    if(!v || v.phase !== 'spiel'){ spielBox.innerHTML = ''; return; }
+    if(lobby){ lobby.schliessen(); lobby = null; }
+    const ich = v.spieler.find(function(p){ return p.id === net.meineSpielerId(); });
+    const ab = v.abstimmung;
+    spielBox.innerHTML = '<div class="kn"><div class="kn-card kn-gold kn-stack"><div class="kn-kicker">Mini-Spiel · ' + (net.istHost() ? 'Host' : 'Mitspieler') + '</div>' +
+      '<div class="zahl" id="z">' + v.zaehler + '</div><button class="kn-btn" id="plus">+1</button></div>' +
+      '<div class="kn-card"><div class="kn-kicker">Meine Geheimzahl</div><div class="geheim" id="g">' + (ich && ich.geheim ? KabinettLobby.esc(ich.geheim.ziel) : '–') + '</div>' +
+      '<pre>' + v.spieler.map(function(p){ return p.name + ': ' + (p.geheim && !p.geheim.verdeckt ? p.geheim.ziel : '???'); }).join('\n') + '</pre></div>' +
+      '<div class="kn-card kn-stack"><div class="kn-kicker">Abstimmung</div>' +
+      (net.istHost() ? '<button class="kn-btn kn-2" id="abst">Abstimmung starten</button>' : '') +
+      '<div id="anfrage"></div><div id="ergebnis" class="kn-sub">' + (ab ? KabinettLobby.esc(JSON.stringify(ab)) : '') + '</div></div></div>';
+    document.getElementById('plus').onclick = function(){ net.sendeAktion({typ: 'plus'}); };
+    const b = document.getElementById('abst');
+    if(b) b.onclick = async function(){
+      const ids = M.state.spieler.map(function(p){ return p.id; });
+      const w = await net.sammeln({id: 'abst' + Date.now(), titel: 'Abstimmung: Pizza?', typ: 'ja_nein', spielerIds: ids, timeoutSek: 60, ersatz: function(){ return false; }});
+      const ja = Object.keys(w).filter(function(k){ return w[k]; }).length;
+      net.sendeAktion({typ: 'abstimmung', daten: {ja: ja, nein: ids.length - ja}});
+    };
+  };
+  net.onAnfrage(function(a){
+    const el = document.getElementById('anfrage'); if(!el) return;
+    el.innerHTML = '<div class="kn-row"><button class="kn-btn" data-j="1">Ja</button><button class="kn-btn kn-2" data-j="0">Nein</button></div>';
+    el.querySelectorAll('button').forEach(function(bt){ bt.onclick = function(){ net.sendeEingabe(a.id, bt.dataset.j === '1'); el.innerHTML = 'Gesendet.'; }; });
+  });
+  net.onHost(function(i){ if(i.ich){ M.zeichne(); } });
+  function startLobby(){
+    lobby = KabinettLobby.zeige(lobbyBox, {net: net, mindestSpieler: 2, onStart: function(liste){
+      net.sendeAktion({typ: 'start', namen: liste.map(function(p){ return p.name; })});
+      net.zuordnenNachNamen(); M.zeichne();
+    }});
+  }
+  startLobby();
+  const ib = document.createElement('button'); ib.className = 'kn-btn kn-2'; ib.style.cssText = 'max-width:520px;margin:0 auto 16px'; ib.textContent = '📲 App installieren'; app.appendChild(ib);
+  KabinettInstall.knopfFuer(ib); KabinettInstall.start({sw: '../sw.js'}).then(function(r){ window.SWREG = r; });
+  window.M = M; window.net = net;
+}
+
+/* ---------------------------------------------------------------- Selbsttest (3 Teilnehmer in einer Seite) */
+async function selbsttest(){
+  const out = document.getElementById('selbst'); out.style.display = 'block';
+  document.getElementById('app').style.display = 'none';
+  const erg = [];
+  function pruefe(name, ok, info){ erg.push({name: name, ok: !!ok}); zeige(); if(!ok) console.error('FEHLER:', name, info || ''); }
+  function zeige(){
+    const gut = erg.filter(function(e){ return e.ok; }).length;
+    out.innerHTML = '<h2 id="score">' + gut + ' von ' + erg.length + ' OK</h2>' + erg.map(function(e){ return '<div class="' + (e.ok ? 'ok' : 'bad') + '">' + (e.ok ? '✔ ' : '✘ ') + e.name + '</div>'; }).join('');
+    window.SELBSTTEST = {ok: gut, gesamt: erg.length, fertig: !!window.__fertig, fehler: erg.filter(function(e){ return !e.ok; }).map(function(e){ return e.name; })};
+  }
+  async function bis(fn, ms, name){
+    const t0 = Date.now();
+    while(Date.now() - t0 < (ms || 8000)){ try{ if(fn()) return true; }catch(e){} await new Promise(function(r){ setTimeout(r, 80); }); }
+    return false;
+  }
+  const lauf = 'T' + Math.floor(Math.random() * 1e6);
+  function neu(n){ const net = KabinettNetz.neu({cid: lauf + n, speicherPrefix: lauf + n + '_'}); const M = verbinde(net, miniSpiel()); return {net: net, M: M, n: n}; }
+  const A = neu('a'), B = neu('b'), C = neu('c');
+  const geseheneChats = {B: [], C: []}, anfragen = {B: [], C: []}, warten = {C: []}, reakt = {C: []};
+  try{
+    // 1. Raum erstellen
+    let code = null;
+    try{ code = await A.net.raumErstellen('Anna'); }catch(e){ pruefe('Raum erstellen (Realtime verbunden): ' + e.message, false); throw e; }
+    pruefe('Raum erstellen: 4-Buchstaben-Code ohne I/J/O/Q', /^[ABCDEFGHKLMNPRSTUVWXYZ]{4}$/.test(code));
+    pruefe('Ersteller ist Host', A.net.istHost());
+    // 2. Beitreten
+    B.net.onChat(function(m){ geseheneChats.B.push(m); });
+    C.net.onChat(function(m){ geseheneChats.C.push(m); });
+    C.net.onReaktion(function(r){ reakt.C.push(r); });
+    B.net.onAnfrage(function(a){ anfragen.B.push(a); });
+    C.net.onAnfrage(function(a){ anfragen.C.push(a); });
+    C.net.onWarten(function(w){ warten.C.push(w); });
+    await B.net.beitreten(code, 'Ben'); await C.net.beitreten(code.toLowerCase(), 'Cleo');
+    pruefe('Ben und Cleo treten bei (Code, auch klein geschrieben)', B.net.imRaum() && C.net.imRaum() && !B.net.istHost());
+    pruefe('Presence: Host sieht 3 Spieler online', await bis(function(){ return A.net.spielerListe().filter(function(p){ return p.online; }).length === 3; }));
+    pruefe('Presence: Cleo sieht ebenfalls 3 Spieler', await bis(function(){ return C.net.spielerListe().length === 3; }));
+    const dev = A.net.spielerListe()[0].geraet;
+    pruefe('Gerätetyp erkannt', ['pc', 'iphone', 'android', 'tablet'].indexOf(dev) !== -1);
+    // 3. Spielstart + Zuordnung
+    A.net.sendeAktion({typ: 'start', namen: ['Anna', 'Ben', 'Cleo']}); A.net.zuordnenNachNamen();
+    pruefe('Zustand kommt bei Ben an (Phase spiel)', await bis(function(){ return B.M.ansicht && B.M.ansicht.phase === 'spiel'; }));
+    pruefe('Zustand kommt bei Cleo an', await bis(function(){ return C.M.ansicht && C.M.ansicht.phase === 'spiel'; }));
+    pruefe('Spieler-Zuordnung: Ben ist p1, Cleo ist p2', await bis(function(){ return B.net.meineSpielerId() === 'p1' && C.net.meineSpielerId() === 'p2'; }));
+    // 4. Aktionen
+    B.net.sendeAktion({typ: 'plus'}); B.net.sendeAktion({typ: 'plus'}); C.net.sendeAktion({typ: 'plus'}); A.net.sendeAktion({typ: 'plus'});
+    pruefe('Aktionen kommen beim Host an (Zähler = 4)', await bis(function(){ return A.M.state.zaehler === 4; }));
+    pruefe('Neuer Zustand kommt bei allen an (Zähler 4 bei Ben und Cleo)', await bis(function(){ return B.M.ansicht.zaehler === 4 && C.M.ansicht.zaehler === 4; }));
+    // 5. Geheimes
+    const gA = A.M.state.spieler[0].geheim.ziel, gB = A.M.state.spieler[1].geheim.ziel, gC = A.M.state.spieler[2].geheim.ziel;
+    const vB = B.M.ansicht, vC = C.M.ansicht;
+    pruefe('Geheimes: Ben sieht seine eigene Geheimzahl', vB.spieler[1].geheim.ziel === gB);
+    pruefe('Geheimes: Ben sieht fremde Geheimzahlen NICHT', vB.spieler[0].geheim.verdeckt && vB.spieler[2].geheim.verdeckt);
+    pruefe('Geheimes: Fremde Zahlen stehen nirgends im Zustand von Ben/Cleo', JSON.stringify(vB).indexOf(gA) === -1 && JSON.stringify(vB).indexOf(gC) === -1 && JSON.stringify(vC).indexOf(gA) === -1 && JSON.stringify(vC).indexOf(gB) === -1);
+    pruefe('Geheimes: Zufalls-Seed/rng werden nicht an Spieler gesendet', vB.rng === undefined && vC.seed === undefined);
+    // 6. Gleichzeitige Abstimmung mit "Warten auf"
+    const ids = ['p0', 'p1', 'p2'];
+    const wp = A.net.sammeln({id: 'abst1', titel: 'Pizza?', typ: 'ja_nein', spielerIds: ids, timeoutSek: 30, ersatz: function(){ return false; }});
+    pruefe('Anfrage erscheint gleichzeitig bei Ben und Cleo', await bis(function(){ return anfragen.B.length === 1 && anfragen.C.length === 1; }));
+    pruefe('Warten-Anzeige bei Cleo nennt ausstehende Spieler', await bis(function(){ return warten.C.some(function(w){ return w && w.ausstehend.indexOf('Ben') !== -1 && w.ausstehend.indexOf('Cleo') !== -1; }); }));
+    B.net.sendeEingabe('abst1', true);
+    pruefe('Warten-Anzeige wird kürzer, wenn Ben geantwortet hat', await bis(function(){ return warten.C.some(function(w){ return w && w.ausstehend.indexOf('Ben') === -1 && w.ausstehend.indexOf('Cleo') !== -1; }); }));
+    C.net.sendeEingabe('abst1', false); A.net.sendeEingabe('abst1', true);
+    const w = await Promise.race([wp, new Promise(function(r){ setTimeout(function(){ r(null); }, 8000); })]);
+    pruefe('Host bekommt alle 3 Eingaben (2 Ja, 1 Nein)', w && w.p0 === true && w.p1 === true && w.p2 === false, JSON.stringify(w));
+    pruefe('Warten-Anzeige verschwindet am Ende', await bis(function(){ return warten.C.length && warten.C[warten.C.length - 1] === null; }));
+    // 7. Chat, Reaktionen, Filter
+    B.net.sendeChat('Hallo zusammen');
+    B.net.sendeChat('du Arschloch');
+    B.net.sendeReaktion('🔥');
+    pruefe('Chat: Nachricht kommt bei Cleo an', await bis(function(){ return geseheneChats.C.some(function(m){ return m.text === 'Hallo zusammen' && m.name === 'Ben'; }); }));
+    pruefe('Chat: Schimpfwort wird mit Sternchen ersetzt', await bis(function(){ return geseheneChats.C.some(function(m){ return /^du \*+$/.test(m.text); }); }));
+    pruefe('Reaktion (🔥) kommt an', await bis(function(){ return reakt.C.some(function(r){ return r.emoji === '🔥' && r.name === 'Ben'; }); }));
+    const F = KabinettNetz.filter;
+    pruefe('Namensfilter: "Hurensohn" und "fuuuck" gesperrt, "Dickens", "Ben", "Marschall" erlaubt',
+      !F.pruefeName('Hurensohn').ok && !F.pruefeName('fuuuck').ok && !F.pruefeName('Sch31ße').ok && F.pruefeName('Dickens').ok && F.pruefeName('Ben').ok && F.pruefeName('Marschall').ok);
+    let abgelehnt = false; try{ await KabinettNetz.neu({cid: lauf + 'x', speicherPrefix: lauf + 'x_'}).raumErstellen('Wichser'); }catch(e){ abgelehnt = true; }
+    pruefe('Raum erstellen mit unpassendem Namen wird abgelehnt', abgelehnt);
+    // 8. Großer Zustand (Komprimierung + Stücke)
+    let ball = ''; for(let i = 0; i < 160000; i++) ball += String.fromCharCode(33 + Math.floor(Math.random() * 90));
+    A.net.sendeAktion({typ: 'ballast', text: ball});
+    pruefe('Großer Zustand (160 KB Zufallstext) kommt vollständig bei Ben und Cleo an', await bis(function(){ return B.M.ansicht.ballast === ball && C.M.ansicht.ballast === ball; }, 15000));
+    A.net.sendeAktion({typ: 'ballast', text: ''});
+    await bis(function(){ return B.M.ansicht.ballast === ''; });
+    // 9. Host-Wechsel (Host stürzt ab)
+    const hostEreignis = []; C.net.onHost(function(i){ hostEreignis.push(i); });
+    const zaehlerVorher = A.M.state.zaehler;
+    await A.net.testHostAusfall();
+    pruefe('Host-Wechsel: Ben (ältester Verbliebener) wird neuer Host', await bis(function(){ return B.net.istHost(); }, 20000));
+    pruefe('Host-Wechsel: Ben hat den letzten Spielstand (Zähler ' + zaehlerVorher + ')', B.M.state.zaehler === zaehlerVorher && B.M.state.spieler.length === 3);
+    pruefe('Host-Wechsel: Cleo erfährt vom neuen Host', await bis(function(){ return hostEreignis.some(function(i){ return i.hostId === B.net.cid; }); }, 10000));
+    C.net.sendeAktion({typ: 'plus'});
+    pruefe('Nach Host-Wechsel: Cleos Aktion landet beim neuen Host (Zähler +1)', await bis(function(){ return B.M.state.zaehler === zaehlerVorher + 1; }, 10000));
+    pruefe('Nach Host-Wechsel: Cleo sieht den neuen Zähler', await bis(function(){ return C.M.ansicht.zaehler === zaehlerVorher + 1; }, 10000));
+    pruefe('Nach Host-Wechsel: Cleo sieht ihre Geheimzahl weiter, die von Ben nicht', C.M.ansicht.spieler[2].geheim.ziel === gC && C.M.ansicht.spieler[1].geheim.verdeckt);
+    // 10. Host lädt Seite neu (Wiederherstellung aus localStorage) – Ben stürzt ab, Cleo übernimmt (Backup)
+    await B.net.testHostAusfall();
+    pruefe('Zweiter Host-Wechsel: Cleo wird Host', await bis(function(){ return C.net.istHost(); }, 20000));
+    // Anna kommt zurück (neue Instanz mit alter cid) als normaler Spieler
+    const A2 = (function(){ const net = KabinettNetz.neu({cid: lauf + 'a', speicherPrefix: lauf + 'a_'}); const M = verbinde(net, miniSpiel()); return {net: net, M: M}; })();
+    await A2.net.beitreten(code, 'Anna');
+    pruefe('Wiederkehrender Ex-Host (Anna) wird normaler Mitspieler mit eigener Sicht', await bis(function(){ return !A2.net.istHost() && A2.M.ansicht && A2.net.meineSpielerId() === 'p0' && A2.M.ansicht.spieler[0].geheim.ziel === gA; }, 15000));
+    await A2.net.verlassen(); await C.net.verlassen();
+    pruefe('Verlassen: Raum ist danach leer', !A2.net.imRaum() && !C.net.imRaum());
+  }catch(e){
+    pruefe('Unerwarteter Fehler: ' + (e && e.message), false, e);
+  }
+  window.__fertig = true; zeige();
+  ['a', 'b', 'c'].forEach(function(n){ try{ ['_kabinett_netz_cid', '_kabinett_netz_sitzung', '_kabinett_netz_backup'].forEach(function(k){ localStorage.removeItem(lauf + n + k); }); }catch(e){} });
+}
+
+if(location.search.indexOf('selbsttest') !== -1) selbsttest(); else manuell();
+</script>
+</body>
+</html>

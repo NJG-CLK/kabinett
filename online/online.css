@@ -1,0 +1,86 @@
+/* KABINETT Online – Styles (Lobby, Chat, Warten, Installieren). Alles mit Präfix kn- ,
+   nutzt die CSS-Variablen der App (--gold, --card ...) mit eigenen Rückfallwerten. */
+.kn{--kn-bg:var(--bg,#070b16);--kn-card:var(--card,#111a2c);--kn-card2:var(--card2,#162138);--kn-line:var(--line2,rgba(255,255,255,.18));
+  --kn-text:var(--text,#f6f2e7);--kn-muted:var(--muted,#9aa7be);--kn-gold:var(--gold,#e9ca7c);--kn-gold2:var(--gold2,#b8953f);
+  --kn-ok:var(--ok,#4fd6a0);--kn-bad:var(--danger,#ff5d70);color:var(--kn-text);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;max-width:560px;margin:0 auto;padding:16px}
+.kn *{box-sizing:border-box}
+.kn h1,.kn h2{margin:0;font-weight:800;letter-spacing:.2px}
+.kn-card{background:linear-gradient(180deg,var(--kn-card2),var(--kn-card));border:1px solid var(--kn-line);border-radius:22px;padding:18px;
+  box-shadow:0 18px 50px rgba(0,0,0,.35);margin-bottom:14px}
+.kn-gold{border-color:rgba(233,202,124,.55)}
+.kn-kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--kn-gold);font-weight:700}
+.kn-sub{color:var(--kn-muted);font-size:14px;line-height:1.45;margin:6px 0 0}
+.kn-stack>*+*{margin-top:12px}
+.kn-input{width:100%;min-height:52px;border-radius:14px;border:1px solid var(--kn-line);background:rgba(255,255,255,.05);color:var(--kn-text);
+  font-size:18px;padding:0 16px;outline:none}
+.kn-input:focus{border-color:var(--kn-gold)}
+.kn-code-input{text-transform:uppercase;letter-spacing:.5em;text-align:center;font-weight:800;font-size:24px}
+.kn-btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:54px;border:0;border-radius:16px;cursor:pointer;
+  font-size:17px;font-weight:800;color:#1b1405;background:linear-gradient(135deg,#fff3cf,#e9ca7c 55%,#b8953f);
+  box-shadow:0 8px 24px rgba(233,202,124,.25)}
+.kn-btn:active{transform:translateY(1px)}
+.kn-btn[disabled]{opacity:.45;cursor:not-allowed;box-shadow:none}
+.kn-btn.kn-2{color:var(--kn-text);background:rgba(255,255,255,.08);border:1px solid var(--kn-line);box-shadow:none}
+.kn-btn.kn-small{min-height:42px;font-size:14px;width:auto;padding:0 16px}
+.kn-row{display:flex;gap:10px;align-items:center}
+.kn-row>*{flex:1}
+.kn-fehler{color:var(--kn-bad);font-size:14px;min-height:18px;margin-top:8px}
+.kn-code{font-size:56px;font-weight:900;letter-spacing:.22em;text-align:center;color:var(--kn-gold);padding-left:.22em;
+  text-shadow:0 0 30px rgba(233,202,124,.35);font-variant-numeric:tabular-nums}
+.kn-liste{list-style:none;margin:0;padding:0}
+.kn-liste li{display:flex;align-items:center;gap:12px;padding:12px 4px;border-top:1px solid var(--kn-line)}
+.kn-liste li:first-child{border-top:0}
+.kn-punkt{width:12px;height:12px;border-radius:50%;background:#59627a;flex:none}
+.kn-punkt.on{background:var(--kn-ok);box-shadow:0 0 10px var(--kn-ok)}
+.kn-name{font-weight:700;flex:1;word-break:break-word}
+.kn-tag{font-size:12px;padding:3px 9px;border-radius:99px;border:1px solid var(--kn-line);color:var(--kn-muted)}
+.kn-tag.gold{color:var(--kn-gold);border-color:rgba(233,202,124,.5)}
+.kn-status{display:inline-flex;gap:6px;align-items:center;font-size:12px;color:var(--kn-muted)}
+.kn-schalter{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:15px}
+.kn-schalter input{width:46px;height:26px;accent-color:#e9ca7c}
+
+/* Warten-Leiste */
+.kn-warten{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(76px + env(safe-area-inset-bottom));z-index:60;max-width:92vw;
+  background:rgba(12,20,36,.96);border:1px solid rgba(233,202,124,.5);border-radius:99px;padding:10px 18px;font-size:14px;color:var(--text,#f6f2e7);
+  box-shadow:0 10px 30px rgba(0,0,0,.5);display:none}
+.kn-warten.an{display:block}
+.kn-warten b{color:var(--gold,#e9ca7c)}
+
+/* Chat */
+.kn-chatknopf{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:61;width:56px;height:56px;border-radius:50%;border:1px solid rgba(233,202,124,.6);
+  background:linear-gradient(135deg,#1a2744,#0c1424);color:#e9ca7c;font-size:26px;cursor:pointer;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+.kn-chatknopf .kn-badge{position:absolute;top:-4px;right:-4px;background:#ff5d70;color:#fff;font-size:12px;font-weight:800;min-width:20px;height:20px;
+  border-radius:10px;display:none;align-items:center;justify-content:center;padding:0 5px}
+.kn-chatknopf .kn-badge.an{display:flex}
+.kn-chat{position:fixed;right:0;bottom:0;z-index:62;width:min(420px,100vw);height:min(560px,78vh);display:none;flex-direction:column;
+  background:#0c1424;border:1px solid rgba(233,202,124,.4);border-radius:22px 22px 0 0;box-shadow:0 -10px 40px rgba(0,0,0,.6);color:#f6f2e7;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
+.kn-chat.an{display:flex}
+.kn-chat-kopf{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;border-bottom:1px solid rgba(255,255,255,.12);font-weight:800}
+.kn-chat-kopf button{background:none;border:0;color:#9aa7be;font-size:22px;cursor:pointer}
+.kn-chat-liste{flex:1;overflow-y:auto;padding:10px 14px;display:flex;flex-direction:column;gap:8px}
+.kn-msg{max-width:84%;padding:8px 12px;border-radius:14px;background:rgba(255,255,255,.07);font-size:15px;word-break:break-word;align-self:flex-start}
+.kn-msg.ich{align-self:flex-end;background:rgba(233,202,124,.18)}
+.kn-msg small{display:block;color:#9aa7be;font-size:11px;margin-bottom:2px}
+.kn-chips{display:flex;gap:6px;overflow-x:auto;padding:6px 12px;scrollbar-width:none}
+.kn-chip{flex:none;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.06);color:#f6f2e7;border-radius:99px;padding:7px 12px;font-size:13px;cursor:pointer}
+.kn-react{display:flex;gap:8px;padding:4px 12px}
+.kn-react button{flex:1;font-size:22px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:6px 0;cursor:pointer}
+.kn-chat-eingabe{display:flex;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom))}
+.kn-chat-eingabe input{flex:1;min-height:44px;border-radius:12px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.05);color:#f6f2e7;font-size:16px;padding:0 12px}
+.kn-chat-eingabe button{min-height:44px;padding:0 16px;border:0;border-radius:12px;background:#e9ca7c;color:#1b1405;font-weight:800;cursor:pointer}
+.kn-flieg{position:fixed;bottom:90px;z-index:70;font-size:40px;pointer-events:none;animation:knflug 2.2s ease-out forwards;text-align:center}
+.kn-flieg small{display:block;font-size:11px;color:#f6f2e7;text-shadow:0 1px 4px #000}
+@keyframes knflug{0%{transform:translateY(0) scale(.6);opacity:0}15%{opacity:1;transform:translateY(-40px) scale(1.1)}100%{transform:translateY(-320px) scale(1);opacity:0}}
+
+/* Installieren */
+.kn-install{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:80;max-width:520px;margin:0 auto;background:#111a2c;
+  border:1px solid rgba(233,202,124,.55);border-radius:20px;padding:16px;color:#f6f2e7;box-shadow:0 14px 40px rgba(0,0,0,.6);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;font-size:15px;line-height:1.45}
+.kn-install ol{margin:8px 0;padding-left:20px}
+.kn-install .kn-row{margin-top:10px}
+.kn-neuehinweis{position:fixed;left:12px;right:12px;top:calc(12px + env(safe-area-inset-top));z-index:90;max-width:520px;margin:0 auto;background:#162138;
+  border:1px solid #e9ca7c;border-radius:16px;padding:12px 14px;color:#f6f2e7;display:flex;gap:10px;align-items:center;font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+.kn-neuehinweis span{flex:1}
+.kn-neuehinweis button{border:0;border-radius:10px;padding:9px 14px;font-weight:800;background:#e9ca7c;color:#1b1405;cursor:pointer}

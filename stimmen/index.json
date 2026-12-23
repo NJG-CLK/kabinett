@@ -1,0 +1,2037 @@
+[
+ {
+  "id": "t01",
+  "rolle": "ulmer",
+  "datei": "ulmer/t01.mp3",
+  "text": "Willkommen bei KABINETT! Hier startest du ein neues Spiel. Trage deinen Namen ein und wähle \"Neues Spiel\".",
+  "schluessel": "willkommenbeikabinetthierstartestdueinneuesspieltragedeinennameneinundwähleneuesspiel",
+  "situation": "tutorial_start"
+ },
+ {
+  "id": "t02",
+  "rolle": "ulmer",
+  "datei": "ulmer/t02.mp3",
+  "text": "Tragt alle Spielernamen ein. Mindestens 3 Parteien, Computer-Parteien füllen auf.",
+  "schluessel": "tragtallespielernameneinmindestens3parteiencomputerparteienfüllenauf",
+  "situation": "tutorial_spieler"
+ },
+ {
+  "id": "t03",
+  "rolle": "ulmer",
+  "datei": "ulmer/t03.mp3",
+  "text": "Wähle Freunde aus deiner Liste oder füge neue hinzu – sie schlagen dir beim nächsten Spiel Namen vor.",
+  "schluessel": "wählefreundeausdeinerlisteoderfügeneuehinzusieschlagendirbeimnächstenspielnamenvor",
+  "situation": "tutorial_freund_wahl"
+ },
+ {
+  "id": "t04",
+  "rolle": "ulmer",
+  "datei": "ulmer/t04.mp3",
+  "text": "Schnellstart: Jeder bekommt eine zufällige, fertige Partei. Direkt in den Wahlkampf!",
+  "schluessel": "schnellstartjederbekommteinezufälligefertigeparteidirektindenwahlkampf",
+  "situation": "tutorial_schnellstart"
+ },
+ {
+  "id": "t05",
+  "rolle": "ulmer",
+  "datei": "ulmer/t05.mp3",
+  "text": "Gründet eure Parteien Schritt für Schritt: Name, Logo, Position, Interessen, Versprechen.",
+  "schluessel": "gründeteureparteienschrittfürschrittnamelogopositioninteressenversprechen",
+  "situation": "tutorial_gruendung"
+ },
+ {
+  "id": "t06",
+  "rolle": "ulmer",
+  "datei": "ulmer/t06.mp3",
+  "text": "Wahlkampf: Wählt Themen, haltet Reden, reagiert auf Ereignisse. Sammelt Wählerstimmen!",
+  "schluessel": "wahlkampfwähltthemenhaltetredenreagiertaufereignissesammeltwählerstimmen",
+  "situation": "tutorial_wahlkampf"
+ },
+ {
+  "id": "t07",
+  "rolle": "ulmer",
+  "datei": "ulmer/t07.mp3",
+  "text": "Der Wahlabend: Prognose, Hochrechnung, Endergebnis. Wer hat die meisten Sitze?",
+  "schluessel": "derwahlabendprognosehochrechnungendergebniswerhatdiemeistensitze",
+  "situation": "tutorial_wahlabend"
+ },
+ {
+  "id": "t08",
+  "rolle": "ulmer",
+  "datei": "ulmer/t08.mp3",
+  "text": "Koalitionsverhandlungen: Findet Partner für eine Mehrheit. Verhandelt Forderungen.",
+  "schluessel": "koalitionsverhandlungenfindetpartnerfüreinemehrheitverhandeltforderungen",
+  "situation": "tutorial_koalition"
+ },
+ {
+  "id": "t09",
+  "rolle": "ulmer",
+  "datei": "ulmer/t09.mp3",
+  "text": "Ministerien verteilen: Wer übernimmt welches Ressort in der Regierung?",
+  "schluessel": "ministerienverteilenwerübernimmtwelchesressortinderregierung",
+  "situation": "tutorial_ministerien"
+ },
+ {
+  "id": "t10",
+  "rolle": "ulmer",
+  "datei": "ulmer/t10.mp3",
+  "text": "Regieren: Haushalt, Krisen, Gesetze. Haltet die Landeswerte im Gleichgewicht!",
+  "schluessel": "regierenhaushaltkrisengesetzehaltetdielandeswerteimgleichgewicht",
+  "situation": "tutorial_regieren"
+ },
+ {
+  "id": "t11",
+  "rolle": "ulmer",
+  "datei": "ulmer/t11.mp3",
+  "text": "Nach der Legislatur: Neuwahl. Kannst du deine Regierung verteidigen?",
+  "schluessel": "nachderlegislaturneuwahlkannstdudeineregierungverteidigen",
+  "situation": "tutorial_neuwahl"
+ },
+ {
+  "id": "t12",
+  "rolle": "ulmer",
+  "datei": "ulmer/t12.mp3",
+  "text": "Spielende! Wer die meisten Siege hat, gewinnt die Ewige Rivalität.",
+  "schluessel": "spielendewerdiemeistensiegehatgewinntdieewigerivalität",
+  "situation": "tutorial_sieger"
+ },
+ {
+  "id": "t13",
+  "rolle": "ulmer",
+  "datei": "ulmer/t13.mp3",
+  "text": "Meine Partei: Deine Zentrale. Sieh deine Versprechen, Budget und Erfolge.",
+  "schluessel": "meineparteideinezentralesiehdeineversprechenbudgetunderfolge",
+  "situation": "tutorial_meine_partei"
+ },
+ {
+  "id": "t14",
+  "rolle": "ulmer",
+  "datei": "ulmer/t14.mp3",
+  "text": "Daten: Spielstand exportieren, importieren, Profil und Freunde verwalten.",
+  "schluessel": "datenspielstandexportierenimportierenprofilundfreundeverwalten",
+  "situation": "tutorial_daten"
+ },
+ {
+  "id": "t15",
+  "rolle": "ulmer",
+  "datei": "ulmer/t15.mp3",
+  "text": "Tageskrise: Ein kurzes Solo-Szenario für Zwischendurch. Meistere die Herausforderung!",
+  "schluessel": "tageskriseeinkurzessoloszenariofürzwischendurchmeisteredieherausforderung",
+  "situation": "tutorial_tageskrise"
+ },
+ {
+  "id": "t16",
+  "rolle": "ulmer",
+  "datei": "ulmer/t16.mp3",
+  "text": "Verlauf: Alle deine gespielten Partien mit Ergebnissen und Statistiken.",
+  "schluessel": "verlaufalledeinegespieltenpartienmitergebnissenundstatistiken",
+  "situation": "tutorial_verlauf"
+ },
+ {
+  "id": "t17",
+  "rolle": "ulmer",
+  "datei": "ulmer/t17.mp3",
+  "text": "Online-Lobby: Erstelle einen Raum oder trete bei. Spielt auf eigenen Geräten!",
+  "schluessel": "onlinelobbyerstelleeinenraumodertretebeispieltaufeigenengeräten",
+  "situation": "tutorial_online"
+ },
+ {
+  "id": "t18",
+  "rolle": "ulmer",
+  "datei": "ulmer/t18.mp3",
+  "text": "Online-Parteien: Host startet den Wahlkampf. Gäste können einmal neu würfeln.",
+  "schluessel": "onlineparteienhoststartetdenwahlkampfgästekönneneinmalneuwürfeln",
+  "situation": "tutorial_online_partei"
+ },
+ {
+  "id": "knapp_1",
+  "rolle": "ulmer",
+  "datei": "ulmer/knapp_1.mp3",
+  "text": "Das wird knapp, meine Damen und Herren. Da zittern nicht nur die Kandidaten.",
+  "schluessel": "daswirdknappmeinedamenundherrendazitternnichtnurdiekandidaten",
+  "situation": "knapp"
+ },
+ {
+  "id": "knapp_2",
+  "rolle": "ulmer",
+  "datei": "ulmer/knapp_2.mp3",
+  "text": "Ein Kopf-an-Kopf-Rennen. So etwas lässt selbst alte Professoren nicht schlafen.",
+  "schluessel": "einkopfankopfrennensoetwaslässtselbstalteprofessorennichtschlafen",
+  "situation": "knapp"
+ },
+ {
+  "id": "knapp_3",
+  "rolle": "ulmer",
+  "datei": "ulmer/knapp_3.mp3",
+  "text": "Jede einzelne Stimme zählt heute Abend. Das ist keine Floskel, das ist Mathematik.",
+  "schluessel": "jedeeinzelnestimmezähltheuteabenddasistkeinefloskeldasistmathematik",
+  "situation": "knapp"
+ },
+ {
+  "id": "erdrutsch_1",
+  "rolle": "ulmer",
+  "datei": "ulmer/erdrutsch_1.mp3",
+  "text": "Das nenne ich einen Erdrutsch. Da bleibt kein Stein auf dem anderen.",
+  "schluessel": "dasnenneicheinenerdrutschdableibtkeinsteinaufdemanderen",
+  "situation": "erdrutsch"
+ },
+ {
+  "id": "erdrutsch_2",
+  "rolle": "ulmer",
+  "datei": "ulmer/erdrutsch_2.mp3",
+  "text": "Solche Verschiebungen sieht man selten. Die Wähler haben deutlich gesprochen.",
+  "schluessel": "solcheverschiebungensiehtmanseltendiewählerhabendeutlichgesprochen",
+  "situation": "erdrutsch"
+ },
+ {
+  "id": "erdrutsch_3",
+  "rolle": "ulmer",
+  "datei": "ulmer/erdrutsch_3.mp3",
+  "text": "Ein politisches Erdbeben. Ich hole schon mal die Geschichtsbücher.",
+  "schluessel": "einpolitischeserdbebenichholeschonmaldiegeschichtsbücher",
+  "situation": "erdrutsch"
+ },
+ {
+  "id": "neuling_stark_1",
+  "rolle": "ulmer",
+  "datei": "ulmer/neuling_stark_1.mp3",
+  "text": "Ein starker Neuling. Die alten Hasen sollten ab sofort nervös werden.",
+  "schluessel": "einstarkerneulingdiealtenhasensolltenabsofortnervöswerden",
+  "situation": "neuling_stark"
+ },
+ {
+  "id": "neuling_stark_2",
+  "rolle": "ulmer",
+  "datei": "ulmer/neuling_stark_2.mp3",
+  "text": "Frischer Wind im Parlament. Manche nennen es Sturm, ich nenne es Demokratie.",
+  "schluessel": "frischerwindimparlamentmanchenennenessturmichnenneesdemokratie",
+  "situation": "neuling_stark"
+ },
+ {
+  "id": "kanzler_verliert_1",
+  "rolle": "ulmer",
+  "datei": "ulmer/kanzler_verliert_1.mp3",
+  "text": "Wer regiert, muss auch verlieren können. Heute lernt das jemand auf die harte Tour.",
+  "schluessel": "werregiertmussauchverlierenkönnenheutelerntdasjemandaufdiehartetour",
+  "situation": "kanzler_verliert"
+ },
+ {
+  "id": "kanzler_verliert_2",
+  "rolle": "ulmer",
+  "datei": "ulmer/kanzler_verliert_2.mp3",
+  "text": "Die Regierung verliert deutlich. Das wird für lange Gesichter im Kanzleramt sorgen.",
+  "schluessel": "dieregierungverliertdeutlichdaswirdfürlangegesichterimkanzleramtsorgen",
+  "situation": "kanzler_verliert"
+ },
+ {
+  "id": "unter_huerde_1",
+  "rolle": "ulmer",
+  "datei": "ulmer/unter_huerde_1.mp3",
+  "text": "Knapp unter der Hürde, das ist bitter. Aber so sind die Regeln nun mal.",
+  "schluessel": "knappunterderhürdedasistbitterabersosinddieregelnnunmal",
+  "situation": "unter_huerde"
+ },
+ {
+  "id": "unter_huerde_2",
+  "rolle": "ulmer",
+  "datei": "ulmer/unter_huerde_2.mp3",
+  "text": "Ein paar Stimmen zu wenig, und schon ist der Traum vom Parlament vorbei.",
+  "schluessel": "einpaarstimmenzuwenigundschonistdertraumvomparlamentvorbei",
+  "situation": "unter_huerde"
+ },
+ {
+  "id": "koalition_schwierig_1",
+  "rolle": "ulmer",
+  "datei": "ulmer/koalition_schwierig_1.mp3",
+  "text": "Eine Regierung zu bilden, wird nicht leicht. Jetzt beginnt die hohe Kunst des Kompromisses.",
+  "schluessel": "eineregierungzubildenwirdnichtleichtjetztbeginntdiehohekunstdeskompromisses",
+  "situation": "koalition_schwierig"
+ },
+ {
+  "id": "koalition_schwierig_2",
+  "rolle": "ulmer",
+  "datei": "ulmer/koalition_schwierig_2.mp3",
+  "text": "Viele Wünsche, wenige Sitze. Die Verhandlungen werden spannender als jeder Krimi.",
+  "schluessel": "vielewünschewenigesitzedieverhandlungenwerdenspannenderalsjederkrimi",
+  "situation": "koalition_schwierig"
+ },
+ {
+  "id": "absolute_mehrheit_1",
+  "rolle": "ulmer",
+  "datei": "ulmer/absolute_mehrheit_1.mp3",
+  "text": "Eine absolute Mehrheit. Da kann man in Ruhe durchregieren, wenn man will.",
+  "schluessel": "eineabsolutemehrheitdakannmaninruhedurchregierenwennmanwill",
+  "situation": "absolute_mehrheit"
+ },
+ {
+  "id": "absolute_mehrheit_2",
+  "rolle": "ulmer",
+  "datei": "ulmer/absolute_mehrheit_2.mp3",
+  "text": "Alleine zu regieren ist bequem. Aber Macht bedeutet auch Verantwortung, vergessen Sie das nicht.",
+  "schluessel": "alleinezuregierenistbequemabermachtbedeutetauchverantwortungvergessensiedasnicht",
+  "situation": "absolute_mehrheit"
+ },
+ {
+  "id": "ueberraschung_1",
+  "rolle": "ulmer",
+  "datei": "ulmer/ueberraschung_1.mp3",
+  "text": "Das hat wohl niemand kommen sehen. Genau das macht Wahlen so reizvoll.",
+  "schluessel": "dashatwohlniemandkommensehengenaudasmachtwahlensoreizvoll",
+  "situation": "ueberraschung"
+ },
+ {
+  "id": "ueberraschung_2",
+  "rolle": "ulmer",
+  "datei": "ulmer/ueberraschung_2.mp3",
+  "text": "Eine echte Überraschung. Die Meinungsforscher werden heute Nacht schlecht schlafen.",
+  "schluessel": "eineechteüberraschungdiemeinungsforscherwerdenheutenachtschlechtschlafen",
+  "situation": "ueberraschung"
+ },
+ {
+  "id": "gruppen_1",
+  "rolle": "ulmer",
+  "datei": "ulmer/gruppen_1.mp3",
+  "text": "Schauen Sie sich die Wählergruppen an. Jede Gruppe hat ihre eigene Geschichte.",
+  "schluessel": "schauensiesichdiewählergruppenanjedegruppehatihreeigenegeschichte",
+  "situation": "gruppen"
+ },
+ {
+  "id": "gruppen_2",
+  "rolle": "ulmer",
+  "datei": "ulmer/gruppen_2.mp3",
+  "text": "Wer wählt wen? Die Antwort darauf erzählt mehr über ein Land als jede Rede.",
+  "schluessel": "werwähltwendieantwortdarauferzähltmehrübereinlandalsjederede",
+  "situation": "gruppen"
+ },
+ {
+  "id": "stammwaehler_1",
+  "rolle": "ulmer",
+  "datei": "ulmer/stammwaehler_1.mp3",
+  "text": "Stammwähler sind das Rückgrat jeder Partei. Treue wird eben doch belohnt.",
+  "schluessel": "stammwählersinddasrückgratjederparteitreuewirdebendochbelohnt",
+  "situation": "stammwaehler"
+ },
+ {
+  "id": "stammwaehler_2",
+  "rolle": "ulmer",
+  "datei": "ulmer/stammwaehler_2.mp3",
+  "text": "Die Stammwähler halten zusammen. Das ist Gold wert, vor allem in unsicheren Zeiten.",
+  "schluessel": "diestammwählerhaltenzusammendasistgoldwertvoralleminunsicherenzeiten",
+  "situation": "stammwaehler"
+ },
+ {
+  "id": "wahlkreise_1",
+  "rolle": "ulmer",
+  "datei": "ulmer/wahlkreise_1.mp3",
+  "text": "Hier sehen Sie, wie das Land gewählt hat. Jeder Wahlkreis ist ein kleines Königreich für sich.",
+  "schluessel": "hiersehensiewiedaslandgewählthatjederwahlkreisisteinkleineskönigreichfürsich",
+  "situation": "wahlkreise"
+ },
+ {
+  "id": "wahlkreise_2",
+  "rolle": "ulmer",
+  "datei": "ulmer/wahlkreise_2.mp3",
+  "text": "Ein Blick auf die Karte lohnt sich. Politik ist eben immer auch Geografie.",
+  "schluessel": "einblickaufdiekartelohntsichpolitikistebenimmerauchgeografie",
+  "situation": "wahlkreise"
+ },
+ {
+  "id": "wanderung_1",
+  "rolle": "ulmer",
+  "datei": "ulmer/wanderung_1.mp3",
+  "text": "Wähler wandern, Parteien zittern. Das gehört zum Spiel dazu.",
+  "schluessel": "wählerwandernparteienzitterndasgehörtzumspieldazu",
+  "situation": "wanderung"
+ },
+ {
+  "id": "wanderung_2",
+  "rolle": "ulmer",
+  "datei": "ulmer/wanderung_2.mp3",
+  "text": "Sehen Sie, wohin die Stimmen gewandert sind. Manchmal ist der Weg das eigentliche Ergebnis.",
+  "schluessel": "sehensiewohindiestimmengewandertsindmanchmalistderwegdaseigentlicheergebnis",
+  "situation": "wanderung"
+ },
+ {
+  "id": "allgemein_1",
+  "rolle": "ulmer",
+  "datei": "ulmer/allgemein_1.mp3",
+  "text": "Demokratie ist anstrengend, aber sie ist das Beste, was wir haben.",
+  "schluessel": "demokratieistanstrengendabersieistdasbestewaswirhaben",
+  "situation": "allgemein"
+ },
+ {
+  "id": "allgemein_2",
+  "rolle": "ulmer",
+  "datei": "ulmer/allgemein_2.mp3",
+  "text": "Ich habe schon viele Wahlabende erlebt. Langweilig war keiner davon.",
+  "schluessel": "ichhabeschonvielewahlabendeerlebtlangweiligwarkeinerdavon",
+  "situation": "allgemein"
+ },
+ {
+  "id": "allgemein_3",
+  "rolle": "ulmer",
+  "datei": "ulmer/allgemein_3.mp3",
+  "text": "Behalten Sie die Ruhe. Ergebnisse ändern sich, bis wirklich alles ausgezählt ist.",
+  "schluessel": "behaltensiedieruheergebnisseändernsichbiswirklichallesausgezähltist",
+  "situation": "allgemein"
+ },
+ {
+  "id": "begruessung_1",
+  "rolle": "lea",
+  "datei": "lea/begruessung_1.mp3",
+  "text": "Guten Abend, meine Damen und Herren, und herzlich willkommen zum Wahlabend.",
+  "schluessel": "gutenabendmeinedamenundherrenundherzlichwillkommenzumwahlabend",
+  "situation": "begruessung"
+ },
+ {
+  "id": "begruessung_2",
+  "rolle": "lea",
+  "datei": "lea/begruessung_2.mp3",
+  "text": "Willkommen zu unserer Sondersendung zur Wahl. Ich bin Lea Sommer.",
+  "schluessel": "willkommenzuunserersondersendungzurwahlichbinleasommer",
+  "situation": "begruessung"
+ },
+ {
+  "id": "schluss_wahllokale_1",
+  "rolle": "lea",
+  "datei": "lea/schluss_wahllokale_1.mp3",
+  "text": "Die Wahllokale haben geschlossen. Die ersten Zahlen erwarten wir in wenigen Augenblicken.",
+  "schluessel": "diewahllokalehabengeschlossendieerstenzahlenerwartenwirinwenigenaugenblicken",
+  "situation": "schluss_wahllokale"
+ },
+ {
+  "id": "schluss_wahllokale_2",
+  "rolle": "lea",
+  "datei": "lea/schluss_wahllokale_2.mp3",
+  "text": "Es ist so weit: Die Wahllokale sind geschlossen.",
+  "schluessel": "esistsoweitdiewahllokalesindgeschlossen",
+  "situation": "schluss_wahllokale"
+ },
+ {
+  "id": "prognose_1",
+  "rolle": "lea",
+  "datei": "lea/prognose_1.mp3",
+  "text": "Die erste Prognose liegt jetzt vor.",
+  "schluessel": "dieersteprognoseliegtjetztvor",
+  "situation": "prognose"
+ },
+ {
+  "id": "prognose_2",
+  "rolle": "lea",
+  "datei": "lea/prognose_2.mp3",
+  "text": "Wir haben die erste Prognose für Sie. Sie zeigt ein erstes Bild vom Wahlausgang.",
+  "schluessel": "wirhabendieersteprognosefürsiesiezeigteinerstesbildvomwahlausgang",
+  "situation": "prognose"
+ },
+ {
+  "id": "prognose_3",
+  "rolle": "lea",
+  "datei": "lea/prognose_3.mp3",
+  "text": "Achtung, die Prognose ist da. Sie ist die erste Einschätzung des Abends.",
+  "schluessel": "achtungdieprognoseistdasieistdieersteeinschätzungdesabends",
+  "situation": "prognose"
+ },
+ {
+  "id": "hochrechnung_1",
+  "rolle": "lea",
+  "datei": "lea/hochrechnung_1.mp3",
+  "text": "Die erste Hochrechnung ist eingetroffen. Sie basiert auf bereits ausgezählten Stimmen.",
+  "schluessel": "dieerstehochrechnungisteingetroffensiebasiertaufbereitsausgezähltenstimmen",
+  "situation": "hochrechnung"
+ },
+ {
+  "id": "hochrechnung_2",
+  "rolle": "lea",
+  "datei": "lea/hochrechnung_2.mp3",
+  "text": "Wir haben eine neue Hochrechnung. Das Bild wird nun deutlich genauer.",
+  "schluessel": "wirhabeneineneuehochrechnungdasbildwirdnundeutlichgenauer",
+  "situation": "hochrechnung"
+ },
+ {
+  "id": "vorlaeufig_1",
+  "rolle": "lea",
+  "datei": "lea/vorlaeufig_1.mp3",
+  "text": "Das vorläufige Endergebnis liegt vor. Fast alle Stimmen sind ausgezählt.",
+  "schluessel": "dasvorläufigeendergebnisliegtvorfastallestimmensindausgezählt",
+  "situation": "vorlaeufig"
+ },
+ {
+  "id": "vorlaeufig_2",
+  "rolle": "lea",
+  "datei": "lea/vorlaeufig_2.mp3",
+  "text": "Nun das vorläufige Endergebnis der Wahl.",
+  "schluessel": "nundasvorläufigeendergebnisderwahl",
+  "situation": "vorlaeufig"
+ },
+ {
+  "id": "amtlich_1",
+  "rolle": "lea",
+  "datei": "lea/amtlich_1.mp3",
+  "text": "Das amtliche Endergebnis steht fest. Alle Stimmen sind ausgezählt.",
+  "schluessel": "dasamtlicheendergebnisstehtfestallestimmensindausgezählt",
+  "situation": "amtlich"
+ },
+ {
+  "id": "amtlich_2",
+  "rolle": "lea",
+  "datei": "lea/amtlich_2.mp3",
+  "text": "Der Wahlleiter hat das amtliche Endergebnis bekannt gegeben.",
+  "schluessel": "derwahlleiterhatdasamtlicheendergebnisbekanntgegeben",
+  "situation": "amtlich"
+ },
+ {
+  "id": "sitzverteilung_1",
+  "rolle": "lea",
+  "datei": "lea/sitzverteilung_1.mp3",
+  "text": "So verteilen sich die Sitze im neuen Parlament.",
+  "schluessel": "soverteilensichdiesitzeimneuenparlament",
+  "situation": "sitzverteilung"
+ },
+ {
+  "id": "sitzverteilung_2",
+  "rolle": "lea",
+  "datei": "lea/sitzverteilung_2.mp3",
+  "text": "Die Sitzverteilung steht fest. Schauen wir, wer künftig im Parlament vertreten ist.",
+  "schluessel": "diesitzverteilungstehtfestschauenwirwerkünftigimparlamentvertretenist",
+  "situation": "sitzverteilung"
+ },
+ {
+  "id": "koalitionsrechner_1",
+  "rolle": "lea",
+  "datei": "lea/koalitionsrechner_1.mp3",
+  "text": "Welche Mehrheiten sind möglich? Unser Koalitionsrechner gibt Auskunft.",
+  "schluessel": "welchemehrheitensindmöglichunserkoalitionsrechnergibtauskunft",
+  "situation": "koalitionsrechner"
+ },
+ {
+  "id": "koalitionsrechner_2",
+  "rolle": "lea",
+  "datei": "lea/koalitionsrechner_2.mp3",
+  "text": "Zeit für den Koalitionsrechner. Wer kann mit wem regieren?",
+  "schluessel": "zeitfürdenkoalitionsrechnerwerkannmitwemregieren",
+  "situation": "koalitionsrechner"
+ },
+ {
+  "id": "wahlkreise_1",
+  "rolle": "lea",
+  "datei": "lea/wahlkreise_1.mp3",
+  "text": "Ein Blick in die Wahlkreise zeigt, wie unterschiedlich das Land gewählt hat.",
+  "schluessel": "einblickindiewahlkreisezeigtwieunterschiedlichdaslandgewählthat",
+  "situation": "wahlkreise"
+ },
+ {
+  "id": "wahlkreise_2",
+  "rolle": "lea",
+  "datei": "lea/wahlkreise_2.mp3",
+  "text": "Auf der Karte sehen Sie nun die Ergebnisse aus allen Wahlkreisen.",
+  "schluessel": "aufderkartesehensienundieergebnisseausallenwahlkreisen",
+  "situation": "wahlkreise"
+ },
+ {
+  "id": "verabschiedung_1",
+  "rolle": "lea",
+  "datei": "lea/verabschiedung_1.mp3",
+  "text": "Das war unser Wahlabend. Vielen Dank fürs Zuschauen, und gute Nacht.",
+  "schluessel": "daswarunserwahlabendvielendankfürszuschauenundgutenacht",
+  "situation": "verabschiedung"
+ },
+ {
+  "id": "verabschiedung_2",
+  "rolle": "lea",
+  "datei": "lea/verabschiedung_2.mp3",
+  "text": "Damit verabschiede ich mich für heute. Bleiben Sie informiert, und einen schönen Abend noch.",
+  "schluessel": "damitverabschiedeichmichfürheutebleibensieinformiertundeinenschönenabendnoch",
+  "situation": "verabschiedung"
+ },
+ {
+  "id": "begr1",
+  "rolle": "jana",
+  "datei": "duell/begr1.mp3",
+  "text": "Guten Abend und herzlich willkommen zur grossen Wahlsendung hier in unserem Land. Ich bin Jana Brenner.",
+  "schluessel": "gutenabendundherzlichwillkommenzurgrossenwahlsendunghierinichbinjanabrenner"
+ },
+ {
+  "id": "begr2",
+  "rolle": "tobias",
+  "datei": "duell/begr2.mp3",
+  "text": "Und ich bin Tobias Kehl. Heute Abend fällt die Entscheidung: Wer regiert künftig unser Land?",
+  "schluessel": "undichbintobiaskehlheuteabendfälltdieentscheidungwerregiertkünftigunserland"
+ },
+ {
+  "id": "begr3",
+  "rolle": "jana",
+  "datei": "duell/begr3.mp3",
+  "text": "Viele Parteien, viele Visionen, eine Wahl. Lassen Sie uns gemeinsam den Abend eröffnen.",
+  "schluessel": "zweikandidatinnenzweivisioneneinewahllassensieunsgemeinsamdenabenderöffnen"
+ },
+ {
+  "id": "ueb1",
+  "rolle": "jana",
+  "datei": "duell/ueb1.mp3",
+  "text": "Kommen wir nun zu den ersten Prognosen aus den Wahllokalen.",
+  "schluessel": "kommenwirnunzudenerstenprognosenausdenwahllokalen"
+ },
+ {
+  "id": "ueb2",
+  "rolle": "tobias",
+  "datei": "duell/ueb2.mp3",
+  "text": "Werfen wir einen Blick auf die aktuellen Umfragewerte vor Schliessung der Büros.",
+  "schluessel": "werfenwireinenblickaufdieaktuellenumfragewertevorschliessungderbüros"
+ },
+ {
+  "id": "ueb3",
+  "rolle": "jana",
+  "datei": "duell/ueb3.mp3",
+  "text": "Als nächstes hören wir die Reaktionen der Spitzenkandidaten im Wahlkampfhauptquartier.",
+  "schluessel": "alsnächsteshörenwirdiereaktionenderspitzenkandidatenimwahlkampfhauptquartier"
+ },
+ {
+  "id": "ueb4",
+  "rolle": "tobias",
+  "datei": "duell/ueb4.mp3",
+  "text": "Jetzt schalten wir live zu unserer Korrespondentin vor dem Parlament in der Hauptstadt.",
+  "schluessel": "jetztschaltenwirlivezuunsererkorrespondentinvordemparlamentinderhauptstadt"
+ },
+ {
+  "id": "ueb5",
+  "rolle": "jana",
+  "datei": "duell/ueb5.mp3",
+  "text": "Ein spannender Moment: Die ersten Hochrechnungen trudeln gerade ein.",
+  "schluessel": "einspannendermomentdieerstenhochrechnungentrudelngeradeein"
+ },
+ {
+  "id": "ueb6",
+  "rolle": "tobias",
+  "datei": "duell/ueb6.mp3",
+  "text": "Wie steht es um die Direktmandate in den umkämpften Wahlkreisen?",
+  "schluessel": "wiestehtesumdiedirektmandateindenumkämpftenwahlkreisen"
+ },
+ {
+  "id": "ueb7",
+  "rolle": "jana",
+  "datei": "duell/ueb7.mp3",
+  "text": "Wir analysieren nun die Wählerwanderungen im Vergleich zur letzten Wahl.",
+  "schluessel": "wiranalysierennundiewählerwanderungenimvergleichzurletztenwahl"
+ },
+ {
+  "id": "ueb8",
+  "rolle": "tobias",
+  "datei": "duell/ueb8.mp3",
+  "text": "Kurz vor dem Endergebnis: Die Koalitionsrechner laufen bereits auf Hochtouren.",
+  "schluessel": "kurzvordemendergebnisdiekoalitionsrechnerlaufenbereitsaufhochtouren"
+ },
+ {
+  "id": "schl1",
+  "rolle": "jana",
+  "datei": "duell/schl1.mp3",
+  "text": "Das war ein historischer Wahlabend in unserem Land. Vielen Dank für Ihre Aufmerksamkeit.",
+  "schluessel": "daswareinhistorischerwahlabendinvielendankfürihreaufmerksamkeit"
+ },
+ {
+  "id": "schl2",
+  "rolle": "tobias",
+  "datei": "duell/schl2.mp3",
+  "text": "Jetzt sind Sie gefragt: Stimmen Sie ab, welche Koalition Sie präferieren. Gute Nacht.",
+  "schluessel": "jetztsindsiegefragtstimmensieabwelchekoalitionsiepräferierengutenacht"
+ },
+ {
+  "id": "f01_frage",
+  "rolle": "jana",
+  "datei": "duell/f01_frage.mp3",
+  "text": "Mieten explodieren, W G s sind Luxus. Wie schaffen Sie bezahlbaren Wohnraum für Azubis und Studenten?",
+  "schluessel": "mietenexplodierenwgssindluxuswieschaffensiebezahlbarenwohnraumfürazubisundstudenten"
+ },
+ {
+  "id": "f01_nach",
+  "rolle": "tobias",
+  "datei": "duell/f01_nach.mp3",
+  "text": "Und wer zahlt die Sanierung bestehender Gebäude?",
+  "schluessel": "undwerzahltdiesanierungbestehendergebäude"
+ },
+ {
+  "id": "f01_a1_m",
+  "rolle": "kand_m",
+  "datei": "duell/f01_a1_m.mp3",
+  "text": "Mietendeckel sofort, Spekulanten enteignen, gemeinnützige Bauförderung massiv ausweiten.",
+  "schluessel": "mietendeckelsofortspekulantenenteignengemeinnützigebauförderungmassivausweiten"
+ },
+ {
+  "id": "f01_a1_w",
+  "rolle": "kand_w",
+  "datei": "duell/f01_a1_w.mp3",
+  "text": "Mietendeckel sofort, Spekulanten enteignen, gemeinnützige Bauförderung massiv ausweiten.",
+  "schluessel": "mietendeckelsofortspekulantenenteignengemeinnützigebauförderungmassivausweiten"
+ },
+ {
+  "id": "f01_a2_m",
+  "rolle": "kand_m",
+  "datei": "duell/f01_a2_m.mp3",
+  "text": "Bürokratie abbauen, serielle Bauweise fördern, Mittelstand bei Kosten entlasten.",
+  "schluessel": "bürokratieabbauenseriellebauweisefördernmittelstandbeikostenentlasten"
+ },
+ {
+  "id": "f01_a2_w",
+  "rolle": "kand_w",
+  "datei": "duell/f01_a2_w.mp3",
+  "text": "Bürokratie abbauen, serielle Bauweise fördern, Mittelstand bei Kosten entlasten.",
+  "schluessel": "bürokratieabbauenseriellebauweisefördernmittelstandbeikostenentlasten"
+ },
+ {
+  "id": "f01_a3_m",
+  "rolle": "kand_m",
+  "datei": "duell/f01_a3_m.mp3",
+  "text": "Markt regelt das. Weniger Staat, mehr Eigenverantwortung, Eigentum fördern statt Miete.",
+  "schluessel": "marktregeltdaswenigerstaatmehreigenverantwortungeigentumfördernstattmiete"
+ },
+ {
+  "id": "f01_a3_w",
+  "rolle": "kand_w",
+  "datei": "duell/f01_a3_w.mp3",
+  "text": "Markt regelt das. Weniger Staat, mehr Eigenverantwortung, Eigentum fördern statt Miete.",
+  "schluessel": "marktregeltdaswenigerstaatmehreigenverantwortungeigentumfördernstattmiete"
+ },
+ {
+  "id": "f01_a4_m",
+  "rolle": "kand_m",
+  "datei": "duell/f01_a4_m.mp3",
+  "text": "Ich wohne ja selbst zur Miete, kenne das Problem gut.",
+  "schluessel": "ichwohnejaselbstzurmietekennedasproblemgut"
+ },
+ {
+  "id": "f01_a4_w",
+  "rolle": "kand_w",
+  "datei": "duell/f01_a4_w.mp3",
+  "text": "Ich wohne ja selbst zur Miete, kenne das Problem gut.",
+  "schluessel": "ichwohnejaselbstzurmietekennedasproblemgut"
+ },
+ {
+  "id": "f02_frage",
+  "rolle": "tobias",
+  "datei": "duell/f02_frage.mp3",
+  "text": "eineinhalb Grad Ziel verfehlt. Verbote oder Innovation: Was rettet das Klima schneller und sozial gerecht?",
+  "schluessel": "15gradzielverfehltverboteoderinnovationwasrettetdasklimaschnellerundsozialgerecht"
+ },
+ {
+  "id": "f02_nach",
+  "rolle": "jana",
+  "datei": "duell/f02_nach.mp3",
+  "text": "Wie erklären Sie Pendler die hohen Spritpreise?",
+  "schluessel": "wieerklärensiependlerdiehohenspritpreise"
+ },
+ {
+  "id": "f02_a1_m",
+  "rolle": "kand_m",
+  "datei": "duell/f02_a1_m.mp3",
+  "text": "Klimagerechtigkeit jetzt. Kohleausstieg sofort, Ö P N V gratis, Fleischsteuer einführen.",
+  "schluessel": "klimagerechtigkeitjetztkohleausstiegsofortöpnvgratisfleischsteuereinführen"
+ },
+ {
+  "id": "f02_a1_w",
+  "rolle": "kand_w",
+  "datei": "duell/f02_a1_w.mp3",
+  "text": "Klimagerechtigkeit jetzt. Kohleausstieg sofort, Ö P N V gratis, Fleischsteuer einführen.",
+  "schluessel": "klimagerechtigkeitjetztkohleausstiegsofortöpnvgratisfleischsteuereinführen"
+ },
+ {
+  "id": "f02_a2_m",
+  "rolle": "kand_m",
+  "datei": "duell/f02_a2_m.mp3",
+  "text": "C O zwei-Preis steigen lassen, Technologieoffenheit, soziale Härtefälle abfedern.",
+  "schluessel": "co2preissteigenlassentechnologieoffenheitsozialehärtefälleabfedern"
+ },
+ {
+  "id": "f02_a2_w",
+  "rolle": "kand_w",
+  "datei": "duell/f02_a2_w.mp3",
+  "text": "C O zwei-Preis steigen lassen, Technologieoffenheit, soziale Härtefälle abfedern.",
+  "schluessel": "co2preissteigenlassentechnologieoffenheitsozialehärtefälleabfedern"
+ },
+ {
+  "id": "f02_a3_m",
+  "rolle": "kand_m",
+  "datei": "duell/f02_a3_m.mp3",
+  "text": "Innovation statt Verbote. Kernfusion fördern, Wirtschaft nicht abwürgen.",
+  "schluessel": "innovationstattverbotekernfusionfördernwirtschaftnichtabwürgen"
+ },
+ {
+  "id": "f02_a3_w",
+  "rolle": "kand_w",
+  "datei": "duell/f02_a3_w.mp3",
+  "text": "Innovation statt Verbote. Kernfusion fördern, Wirtschaft nicht abwürgen.",
+  "schluessel": "innovationstattverbotekernfusionfördernwirtschaftnichtabwürgen"
+ },
+ {
+  "id": "f02_a4_m",
+  "rolle": "kand_m",
+  "datei": "duell/f02_a4_m.mp3",
+  "text": "Ich pflanze einen Baum pro Wahlkampfauftritt. Das reicht doch.",
+  "schluessel": "ichpflanzeeinenbaumprowahlkampfauftrittdasreichtdoch"
+ },
+ {
+  "id": "f02_a4_w",
+  "rolle": "kand_w",
+  "datei": "duell/f02_a4_w.mp3",
+  "text": "Ich pflanze einen Baum pro Wahlkampfauftritt. Das reicht doch.",
+  "schluessel": "ichpflanzeeinenbaumprowahlkampfauftrittdasreichtdoch"
+ },
+ {
+  "id": "f03_frage",
+  "rolle": "jana",
+  "datei": "duell/f03_frage.mp3",
+  "text": "Lehrermangel, marode Gebäude, Pisa-Frust. Wie machen Sie Schulen fit für die Zukunft?",
+  "schluessel": "lehrermangelmarodegebäudepisafrustwiemachensieschulenfitfürdiezukunft"
+ },
+ {
+  "id": "f03_nach",
+  "rolle": "tobias",
+  "datei": "duell/f03_nach.mp3",
+  "text": "Was tun gegen den akuten Lehrermangel morgen?",
+  "schluessel": "wastungegendenakutenlehrermangelmorgen"
+ },
+ {
+  "id": "f03_a1_m",
+  "rolle": "kand_m",
+  "datei": "duell/f03_a1_m.mp3",
+  "text": "Bildung kostenlos bis Master, kleinere Klassen, multiprofessionelle Teams Pflicht.",
+  "schluessel": "bildungkostenlosbismasterkleinereklassenmultiprofessionelleteamspflicht"
+ },
+ {
+  "id": "f03_a1_w",
+  "rolle": "kand_w",
+  "datei": "duell/f03_a1_w.mp3",
+  "text": "Bildung kostenlos bis Master, kleinere Klassen, multiprofessionelle Teams Pflicht.",
+  "schluessel": "bildungkostenlosbismasterkleinereklassenmultiprofessionelleteamspflicht"
+ },
+ {
+  "id": "f03_a2_m",
+  "rolle": "kand_m",
+  "datei": "duell/f03_a2_m.mp3",
+  "text": "Digitalpakt zwei Punkt null, Quereinstieg erleichtern, Schulleitungen autonomer machen.",
+  "schluessel": "digitalpakt20quereinstiegerleichternschulleitungenautonomermachen"
+ },
+ {
+  "id": "f03_a2_w",
+  "rolle": "kand_w",
+  "datei": "duell/f03_a2_w.mp3",
+  "text": "Digitalpakt zwei Punkt null, Quereinstieg erleichtern, Schulleitungen autonomer machen.",
+  "schluessel": "digitalpakt20quereinstiegerleichternschulleitungenautonomermachen"
+ },
+ {
+  "id": "f03_a3_m",
+  "rolle": "kand_m",
+  "datei": "duell/f03_a3_m.mp3",
+  "text": "Leistung zählen, Noten ab Klasse 1, Elternwahlrecht bei Schulen stärken.",
+  "schluessel": "leistungzählennotenabklasse1elternwahlrechtbeischulenstärken"
+ },
+ {
+  "id": "f03_a3_w",
+  "rolle": "kand_w",
+  "datei": "duell/f03_a3_w.mp3",
+  "text": "Leistung zählen, Noten ab Klasse 1, Elternwahlrecht bei Schulen stärken.",
+  "schluessel": "leistungzählennotenabklasse1elternwahlrechtbeischulenstärken"
+ },
+ {
+  "id": "f03_a4_m",
+  "rolle": "kand_m",
+  "datei": "duell/f03_a4_m.mp3",
+  "text": "Ich war mal Klassensprecher. Weiss genau, wie Schulhofpolitik geht.",
+  "schluessel": "ichwarmalklassensprecherweissgenauwieschulhofpolitikgeht"
+ },
+ {
+  "id": "f03_a4_w",
+  "rolle": "kand_w",
+  "datei": "duell/f03_a4_w.mp3",
+  "text": "Ich war mal Klassensprecher. Weiss genau, wie Schulhofpolitik geht.",
+  "schluessel": "ichwarmalklassensprecherweissgenauwieschulhofpolitikgeht"
+ },
+ {
+  "id": "f04_frage",
+  "rolle": "tobias",
+  "datei": "duell/f04_frage.mp3",
+  "text": "Funkloch im Klassenzimmer, Behörden faxten noch. Wie wird Digitalisierung endlich Chefsache?",
+  "schluessel": "funklochimklassenzimmerbehördenfaxtennochwiewirddigitalisierungendlichchefsache"
+ },
+ {
+  "id": "f04_nach",
+  "rolle": "jana",
+  "datei": "duell/f04_nach.mp3",
+  "text": "Wer haftet bei K I Fehlentscheidungen im Amt?",
+  "schluessel": "werhaftetbeikifehlentscheidungenimamt"
+ },
+ {
+  "id": "f04_a1_m",
+  "rolle": "kand_m",
+  "datei": "duell/f04_a1_m.mp3",
+  "text": "Internet als Grundrecht, Breitband staatlich, Open Source Pflicht in Behörden.",
+  "schluessel": "internetalsgrundrechtbreitbandstaatlichopensourcepflichtinbehörden"
+ },
+ {
+  "id": "f04_a1_w",
+  "rolle": "kand_w",
+  "datei": "duell/f04_a1_w.mp3",
+  "text": "Internet als Grundrecht, Breitband staatlich, Open Source Pflicht in Behörden.",
+  "schluessel": "internetalsgrundrechtbreitbandstaatlichopensourcepflichtinbehörden"
+ },
+ {
+  "id": "f04_a2_m",
+  "rolle": "kand_m",
+  "datei": "duell/f04_a2_m.mp3",
+  "text": "Glasfaser bis ins Haus, Verwaltung digital first, Datenschutz praxistauglich.",
+  "schluessel": "glasfaserbisinshausverwaltungdigitalfirstdatenschutzpraxistauglich"
+ },
+ {
+  "id": "f04_a2_w",
+  "rolle": "kand_w",
+  "datei": "duell/f04_a2_w.mp3",
+  "text": "Glasfaser bis ins Haus, Verwaltung digital first, Datenschutz praxistauglich.",
+  "schluessel": "glasfaserbisinshausverwaltungdigitalfirstdatenschutzpraxistauglich"
+ },
+ {
+  "id": "f04_a3_m",
+  "rolle": "kand_m",
+  "datei": "duell/f04_a3_m.mp3",
+  "text": "Privatwirtschaft macht Netz. Staat raushalten, fünf G flächendeckend lizenzieren.",
+  "schluessel": "privatwirtschaftmachtnetzstaatraushalten5gflächendeckendlizenzieren"
+ },
+ {
+  "id": "f04_a3_w",
+  "rolle": "kand_w",
+  "datei": "duell/f04_a3_w.mp3",
+  "text": "Privatwirtschaft macht Netz. Staat raushalten, fünf G flächendeckend lizenzieren.",
+  "schluessel": "privatwirtschaftmachtnetzstaatraushalten5gflächendeckendlizenzieren"
+ },
+ {
+  "id": "f04_a4_m",
+  "rolle": "kand_m",
+  "datei": "duell/f04_a4_m.mp3",
+  "text": "Mein Enkel erklärt mir das Internet. Der ist Digitalminister.",
+  "schluessel": "meinenkelerklärtmirdasinternetderistdigitalminister"
+ },
+ {
+  "id": "f04_a4_w",
+  "rolle": "kand_w",
+  "datei": "duell/f04_a4_w.mp3",
+  "text": "Mein Enkel erklärt mir das Internet. Der ist Digitalminister.",
+  "schluessel": "meinenkelerklärtmirdasinternetderistdigitalminister"
+ },
+ {
+  "id": "f05_frage",
+  "rolle": "jana",
+  "datei": "duell/f05_frage.mp3",
+  "text": "Reiche werden reicher, Mitte zahlt. Wie sieht Ihr gerechtes Steuersystem aus?",
+  "schluessel": "reichewerdenreichermittezahltwiesiehtihrgerechtessteuersystemaus"
+ },
+ {
+  "id": "f05_nach",
+  "rolle": "tobias",
+  "datei": "duell/f05_nach.mp3",
+  "text": "Wie finanzieren Sie Infrastruktur ohne neue Schulden?",
+  "schluessel": "wiefinanzierensieinfrastrukturohneneueschulden"
+ },
+ {
+  "id": "f05_a1_m",
+  "rolle": "kand_m",
+  "datei": "duell/f05_a1_m.mp3",
+  "text": "Vermögenssteuer hoch, Erbschaftssteuer schliessen, Spitzensteuer bei 50 Prozent.",
+  "schluessel": "vermögenssteuerhocherbschaftssteuerschliessenspitzensteuerbei50prozent"
+ },
+ {
+  "id": "f05_a1_w",
+  "rolle": "kand_w",
+  "datei": "duell/f05_a1_w.mp3",
+  "text": "Vermögenssteuer hoch, Erbschaftssteuer schliessen, Spitzensteuer bei 50 Prozent.",
+  "schluessel": "vermögenssteuerhocherbschaftssteuerschliessenspitzensteuerbei50prozent"
+ },
+ {
+  "id": "f05_a2_m",
+  "rolle": "kand_m",
+  "datei": "duell/f05_a2_m.mp3",
+  "text": "Mitte entlasten, Schlüsse stopfen, Klima-Soli für Spitzenverdiener.",
+  "schluessel": "mitteentlastenschlüssestopfenklimasolifürspitzenverdiener"
+ },
+ {
+  "id": "f05_a2_w",
+  "rolle": "kand_w",
+  "datei": "duell/f05_a2_w.mp3",
+  "text": "Mitte entlasten, Schlüsse stopfen, Klima-Soli für Spitzenverdiener.",
+  "schluessel": "mitteentlastenschlüssestopfenklimasolifürspitzenverdiener"
+ },
+ {
+  "id": "f05_a3_m",
+  "rolle": "kand_m",
+  "datei": "duell/f05_a3_m.mp3",
+  "text": "Flat Tax für alle. Weniger Steuern, mehr Netto, Bürokratie halbieren.",
+  "schluessel": "flattaxfürallewenigersteuernmehrnettobürokratiehalbieren"
+ },
+ {
+  "id": "f05_a3_w",
+  "rolle": "kand_w",
+  "datei": "duell/f05_a3_w.mp3",
+  "text": "Flat Tax für alle. Weniger Steuern, mehr Netto, Bürokratie halbieren.",
+  "schluessel": "flattaxfürallewenigersteuernmehrnettobürokratiehalbieren"
+ },
+ {
+  "id": "f05_a4_m",
+  "rolle": "kand_m",
+  "datei": "duell/f05_a4_m.mp3",
+  "text": "Steuern sind wie Wetter. Daran ändert kein Kanzler was.",
+  "schluessel": "steuernsindwiewetterdaranändertkeinkanzlerwas"
+ },
+ {
+  "id": "f05_a4_w",
+  "rolle": "kand_w",
+  "datei": "duell/f05_a4_w.mp3",
+  "text": "Steuern sind wie Wetter. Daran ändert kein Kanzler was.",
+  "schluessel": "steuernsindwiewetterdaranändertkeinkanzlerwas"
+ },
+ {
+  "id": "f06_frage",
+  "rolle": "tobias",
+  "datei": "duell/f06_frage.mp3",
+  "text": "Praxen schliessen, Wartezeiten lang, Pflege kracht. Wie sichern Sie Versorgung für alle?",
+  "schluessel": "praxenschliessenwartezeitenlangpflegekrachtwiesichernsieversorgungfüralle"
+ },
+ {
+  "id": "f06_nach",
+  "rolle": "jana",
+  "datei": "duell/f06_nach.mp3",
+  "text": "Was tun gegen Landarztmangel auf dem Land?",
+  "schluessel": "wastungegenlandarztmangelaufdemland"
+ },
+ {
+  "id": "f06_a1_m",
+  "rolle": "kand_m",
+  "datei": "duell/f06_a1_m.mp3",
+  "text": "Bürgerversicherung alle zahlen ein, Gewinnorientierung Kliniken verbieten, Personalbemessung.",
+  "schluessel": "bürgerversicherungallezahleneingewinnorientierungklinikenverbietenpersonalbemessung"
+ },
+ {
+  "id": "f06_a1_w",
+  "rolle": "kand_w",
+  "datei": "duell/f06_a1_w.mp3",
+  "text": "Bürgerversicherung alle zahlen ein, Gewinnorientierung Kliniken verbieten, Personalbemessung.",
+  "schluessel": "bürgerversicherungallezahleneingewinnorientierungklinikenverbietenpersonalbemessung"
+ },
+ {
+  "id": "f06_a2_m",
+  "rolle": "kand_m",
+  "datei": "duell/f06_a2_m.mp3",
+  "text": "Hausarztmodell stärken, Telemedizin Kasse, Pflegekammer bundesweit einführen.",
+  "schluessel": "hausarztmodellstärkentelemedizinkassepflegekammerbundesweiteinführen"
+ },
+ {
+  "id": "f06_a2_w",
+  "rolle": "kand_w",
+  "datei": "duell/f06_a2_w.mp3",
+  "text": "Hausarztmodell stärken, Telemedizin Kasse, Pflegekammer bundesweit einführen.",
+  "schluessel": "hausarztmodellstärkentelemedizinkassepflegekammerbundesweiteinführen"
+ },
+ {
+  "id": "f06_a3_m",
+  "rolle": "kand_m",
+  "datei": "duell/f06_a3_m.mp3",
+  "text": "Mehr Privatversicherung, Eigenverantwortung, Wettbewerb unter Kassen erzwingen.",
+  "schluessel": "mehrprivatversicherungeigenverantwortungwettbewerbunterkassenerzwingen"
+ },
+ {
+  "id": "f06_a3_w",
+  "rolle": "kand_w",
+  "datei": "duell/f06_a3_w.mp3",
+  "text": "Mehr Privatversicherung, Eigenverantwortung, Wettbewerb unter Kassen erzwingen.",
+  "schluessel": "mehrprivatversicherungeigenverantwortungwettbewerbunterkassenerzwingen"
+ },
+ {
+  "id": "f06_a4_m",
+  "rolle": "kand_m",
+  "datei": "duell/f06_a4_m.mp3",
+  "text": "Ich trinke täglich Ingwershot. Brauche keinen Arzt, nur Apotheke.",
+  "schluessel": "ichtrinketäglichingwershotbrauchekeinenarztnurapotheke"
+ },
+ {
+  "id": "f06_a4_w",
+  "rolle": "kand_w",
+  "datei": "duell/f06_a4_w.mp3",
+  "text": "Ich trinke täglich Ingwershot. Brauche keinen Arzt, nur Apotheke.",
+  "schluessel": "ichtrinketäglichingwershotbrauchekeinenarztnurapotheke"
+ },
+ {
+  "id": "f07_frage",
+  "rolle": "jana",
+  "datei": "duell/f07_frage.mp3",
+  "text": "Stau, Bahnchaos, teure Tickets. Wie wird Mobilität bezahlbar, schnell und klimaneutral?",
+  "schluessel": "staubahnchaosteureticketswiewirdmobilitätbezahlbarschnellundklimaneutral"
+ },
+ {
+  "id": "f07_nach",
+  "rolle": "tobias",
+  "datei": "duell/f07_nach.mp3",
+  "text": "Wie finanzieren Sie die marode Schieneninfrastruktur?",
+  "schluessel": "wiefinanzierensiediemarodeschieneninfrastruktur"
+ },
+ {
+  "id": "f07_a1_m",
+  "rolle": "kand_m",
+  "datei": "duell/f07_a1_m.mp3",
+  "text": "Deutschlandticket 29 Euro, Bahn Vorrang, Auto raus aus Städten.",
+  "schluessel": "deutschlandticket29eurobahnvorrangautorausausstädten"
+ },
+ {
+  "id": "f07_a1_w",
+  "rolle": "kand_w",
+  "datei": "duell/f07_a1_w.mp3",
+  "text": "Deutschlandticket 29 Euro, Bahn Vorrang, Auto raus aus Städten.",
+  "schluessel": "deutschlandticket29eurobahnvorrangautorausausstädten"
+ },
+ {
+  "id": "f07_a2_m",
+  "rolle": "kand_m",
+  "datei": "duell/f07_a2_m.mp3",
+  "text": "Schiene sanieren, E-Auto fördern, synthetische Kraftstoffe für Bestand.",
+  "schluessel": "schienesaniereneautofördernsynthetischekraftstoffefürbestand"
+ },
+ {
+  "id": "f07_a2_w",
+  "rolle": "kand_w",
+  "datei": "duell/f07_a2_w.mp3",
+  "text": "Schiene sanieren, E-Auto fördern, synthetische Kraftstoffe für Bestand.",
+  "schluessel": "schienesaniereneautofördernsynthetischekraftstoffefürbestand"
+ },
+ {
+  "id": "f07_a3_m",
+  "rolle": "kand_m",
+  "datei": "duell/f07_a3_m.mp3",
+  "text": "Autobahnen ausbauen, Tempolimit ablehnen, Einzelverkehr Technologieoffenheit.",
+  "schluessel": "autobahnenausbauentempolimitablehneneinzelverkehrtechnologieoffenheit"
+ },
+ {
+  "id": "f07_a3_w",
+  "rolle": "kand_w",
+  "datei": "duell/f07_a3_w.mp3",
+  "text": "Autobahnen ausbauen, Tempolimit ablehnen, Einzelverkehr Technologieoffenheit.",
+  "schluessel": "autobahnenausbauentempolimitablehneneinzelverkehrtechnologieoffenheit"
+ },
+ {
+  "id": "f07_a4_m",
+  "rolle": "kand_m",
+  "datei": "duell/f07_a4_m.mp3",
+  "text": "Ich fahre Dienstwagen. Das Ticket zahlt der Steuerzahler.",
+  "schluessel": "ichfahredienstwagendasticketzahltdersteuerzahler"
+ },
+ {
+  "id": "f07_a4_w",
+  "rolle": "kand_w",
+  "datei": "duell/f07_a4_w.mp3",
+  "text": "Ich fahre Dienstwagen. Das Ticket zahlt der Steuerzahler.",
+  "schluessel": "ichfahredienstwagendasticketzahltdersteuerzahler"
+ },
+ {
+  "id": "f08_frage",
+  "rolle": "tobias",
+  "datei": "duell/f08_frage.mp3",
+  "text": "Boomer gehen, Kassen leer. Arbeiten bis 70 oder Rente ab 63? Ihr Plan?",
+  "schluessel": "boomergehenkassenleerarbeitenbis70oderrenteab63ihrplan"
+ },
+ {
+  "id": "f08_nach",
+  "rolle": "jana",
+  "datei": "duell/f08_nach.mp3",
+  "text": "Wer zahlt die Rente der heutigen 20-Jährigen?",
+  "schluessel": "werzahltdierentederheutigen20jährigen"
+ },
+ {
+  "id": "f08_a1_m",
+  "rolle": "kand_m",
+  "datei": "duell/f08_a1_m.mp3",
+  "text": "Rente mit 63 halten, Erwerbstätigenversicherung, Rentenniveau gesetzlich sichern.",
+  "schluessel": "rentemit63haltenerwerbstätigenversicherungrentenniveaugesetzlichsichern"
+ },
+ {
+  "id": "f08_a1_w",
+  "rolle": "kand_w",
+  "datei": "duell/f08_a1_w.mp3",
+  "text": "Rente mit 63 halten, Erwerbstätigenversicherung, Rentenniveau gesetzlich sichern.",
+  "schluessel": "rentemit63haltenerwerbstätigenversicherungrentenniveaugesetzlichsichern"
+ },
+ {
+  "id": "f08_a2_m",
+  "rolle": "kand_m",
+  "datei": "duell/f08_a2_m.mp3",
+  "text": "Flexibler Renteneintritt, Aktienrente starten, Beitragssatz deckeln.",
+  "schluessel": "flexiblerrenteneintrittaktienrentestartenbeitragssatzdeckeln"
+ },
+ {
+  "id": "f08_a2_w",
+  "rolle": "kand_w",
+  "datei": "duell/f08_a2_w.mp3",
+  "text": "Flexibler Renteneintritt, Aktienrente starten, Beitragssatz deckeln.",
+  "schluessel": "flexiblerrenteneintrittaktienrentestartenbeitragssatzdeckeln"
+ },
+ {
+  "id": "f08_a3_m",
+  "rolle": "kand_m",
+  "datei": "duell/f08_a3_m.mp3",
+  "text": "Renteneintritt an Lebenserwartung koppeln, Kapitaldeckung Pflicht, Privat vor Staat.",
+  "schluessel": "renteneintrittanlebenserwartungkoppelnkapitaldeckungpflichtprivatvorstaat"
+ },
+ {
+  "id": "f08_a3_w",
+  "rolle": "kand_w",
+  "datei": "duell/f08_a3_w.mp3",
+  "text": "Renteneintritt an Lebenserwartung koppeln, Kapitaldeckung Pflicht, Privat vor Staat.",
+  "schluessel": "renteneintrittanlebenserwartungkoppelnkapitaldeckungpflichtprivatvorstaat"
+ },
+ {
+  "id": "f08_a4_m",
+  "rolle": "kand_m",
+  "datei": "duell/f08_a4_m.mp3",
+  "text": "Ich gehe nie in Rente. Kanzler sein ist kein Job, ist Berufung.",
+  "schluessel": "ichgehenieinrentekanzlerseinistkeinjobistberufung"
+ },
+ {
+  "id": "f08_a4_w",
+  "rolle": "kand_w",
+  "datei": "duell/f08_a4_w.mp3",
+  "text": "Ich gehe nie in Rente. Kanzler sein ist kein Job, ist Berufung.",
+  "schluessel": "ichgehenieinrentekanzlerseinistkeinjobistberufung"
+ },
+ {
+  "id": "f09_frage",
+  "rolle": "jana",
+  "datei": "duell/f09_frage.mp3",
+  "text": "Angst vor Kriminalität, Cyberangriffe, Extremismus. Wie schützen Sie Freiheit und Sicherheit?",
+  "schluessel": "angstvorkriminalitätcyberangriffeextremismuswieschützensiefreiheitundsicherheit"
+ },
+ {
+  "id": "f09_nach",
+  "rolle": "tobias",
+  "datei": "duell/f09_nach.mp3",
+  "text": "Wo endet Verhältnismäßigkeit bei Videoüberwachung?",
+  "schluessel": "woendetverhältnismäßigkeitbeivideoüberwachung"
+ },
+ {
+  "id": "f09_a1_m",
+  "rolle": "kand_m",
+  "datei": "duell/f09_a1_m.mp3",
+  "text": "Soziale Prävention statt Überwachung, Polizei entlasten, Rassismus in Behörden aufklären.",
+  "schluessel": "sozialepräventionstattüberwachungpolizeientlastenrassismusinbehördenaufklären"
+ },
+ {
+  "id": "f09_a1_w",
+  "rolle": "kand_w",
+  "datei": "duell/f09_a1_w.mp3",
+  "text": "Soziale Prävention statt Überwachung, Polizei entlasten, Rassismus in Behörden aufklären.",
+  "schluessel": "sozialepräventionstattüberwachungpolizeientlastenrassismusinbehördenaufklären"
+ },
+ {
+  "id": "f09_a2_m",
+  "rolle": "kand_m",
+  "datei": "duell/f09_a2_m.mp3",
+  "text": "Videobeweis an Brennpunkten, Cyberabwehrzentrum stärken, Verfassungsschutz reformieren.",
+  "schluessel": "videobeweisanbrennpunktencyberabwehrzentrumstärkenverfassungsschutzreformieren"
+ },
+ {
+  "id": "f09_a2_w",
+  "rolle": "kand_w",
+  "datei": "duell/f09_a2_w.mp3",
+  "text": "Videobeweis an Brennpunkten, Cyberabwehrzentrum stärken, Verfassungsschutz reformieren.",
+  "schluessel": "videobeweisanbrennpunktencyberabwehrzentrumstärkenverfassungsschutzreformieren"
+ },
+ {
+  "id": "f09_a3_m",
+  "rolle": "kand_m",
+  "datei": "duell/f09_a3_m.mp3",
+  "text": "Null Toleranz, mehr Gefängnisplätze, Vorratsdatenspeicherung wieder einführen.",
+  "schluessel": "nulltoleranzmehrgefängnisplätzevorratsdatenspeicherungwiedereinführen"
+ },
+ {
+  "id": "f09_a3_w",
+  "rolle": "kand_w",
+  "datei": "duell/f09_a3_w.mp3",
+  "text": "Null Toleranz, mehr Gefängnisplätze, Vorratsdatenspeicherung wieder einführen.",
+  "schluessel": "nulltoleranzmehrgefängnisplätzevorratsdatenspeicherungwiedereinführen"
+ },
+ {
+  "id": "f09_a4_m",
+  "rolle": "kand_m",
+  "datei": "duell/f09_a4_m.mp3",
+  "text": "Ich habe Bodyguards. Fühle mich sicher. Sie auch bald.",
+  "schluessel": "ichhabebodyguardsfühlemichsichersieauchbald"
+ },
+ {
+  "id": "f09_a4_w",
+  "rolle": "kand_w",
+  "datei": "duell/f09_a4_w.mp3",
+  "text": "Ich habe Bodyguards. Fühle mich sicher. Sie auch bald.",
+  "schluessel": "ichhabebodyguardsfühlemichsichersieauchbald"
+ },
+ {
+  "id": "f10_frage",
+  "rolle": "tobias",
+  "datei": "duell/f10_frage.mp3",
+  "text": "Fachkräftemangel trifft Asylkrise. Wie gestalten Sie Einwanderung human und nutzbringend?",
+  "schluessel": "fachkräftemangeltrifftasylkrisewiegestaltensieeinwanderunghumanundnutzbringend"
+ },
+ {
+  "id": "f10_nach",
+  "rolle": "jana",
+  "datei": "duell/f10_nach.mp3",
+  "text": "Wie vermeiden Sie Pull-Effekte bei großzügigen Regeln?",
+  "schluessel": "wievermeidensiepulleffektebeigroßzügigenregeln"
+ },
+ {
+  "id": "f10_a1_m",
+  "rolle": "kand_m",
+  "datei": "duell/f10_a1_m.mp3",
+  "text": "Bleiberecht bei Arbeit, Seenotrettung Pflicht, Kommunen finanziell stärker beteiligen.",
+  "schluessel": "bleiberechtbeiarbeitseenotrettungpflichtkommunenfinanziellstärkerbeteiligen"
+ },
+ {
+  "id": "f10_a1_w",
+  "rolle": "kand_w",
+  "datei": "duell/f10_a1_w.mp3",
+  "text": "Bleiberecht bei Arbeit, Seenotrettung Pflicht, Kommunen finanziell stärker beteiligen.",
+  "schluessel": "bleiberechtbeiarbeitseenotrettungpflichtkommunenfinanziellstärkerbeteiligen"
+ },
+ {
+  "id": "f10_a2_m",
+  "rolle": "kand_m",
+  "datei": "duell/f10_a2_m.mp3",
+  "text": "Chancen-Aufenthaltsrecht, Verfahren beschleunigen, Integration fördern und fordern.",
+  "schluessel": "chancenaufenthaltsrechtverfahrenbeschleunigenintegrationfördernundfordern"
+ },
+ {
+  "id": "f10_a2_w",
+  "rolle": "kand_w",
+  "datei": "duell/f10_a2_w.mp3",
+  "text": "Chancen-Aufenthaltsrecht, Verfahren beschleunigen, Integration fördern und fordern.",
+  "schluessel": "chancenaufenthaltsrechtverfahrenbeschleunigenintegrationfördernundfordern"
+ },
+ {
+  "id": "f10_a3_m",
+  "rolle": "kand_m",
+  "datei": "duell/f10_a3_m.mp3",
+  "text": "Grenzen schützen, Asyl nur noch subsidiär, Remigration konsequent durchsetzen.",
+  "schluessel": "grenzenschützenasylnurnochsubsidiärremigrationkonsequentdurchsetzen"
+ },
+ {
+  "id": "f10_a3_w",
+  "rolle": "kand_w",
+  "datei": "duell/f10_a3_w.mp3",
+  "text": "Grenzen schützen, Asyl nur noch subsidiär, Remigration konsequent durchsetzen.",
+  "schluessel": "grenzenschützenasylnurnochsubsidiärremigrationkonsequentdurchsetzen"
+ },
+ {
+  "id": "f10_a4_m",
+  "rolle": "kand_m",
+  "datei": "duell/f10_a4_m.mp3",
+  "text": "Meine Oma war auch eingewandert. Aus Pommern. Läuft.",
+  "schluessel": "meineomawaraucheingewandertauspommernläuft"
+ },
+ {
+  "id": "f10_a4_w",
+  "rolle": "kand_w",
+  "datei": "duell/f10_a4_w.mp3",
+  "text": "Meine Oma war auch eingewandert. Aus Pommern. Läuft.",
+  "schluessel": "meineomawaraucheingewandertauspommernläuft"
+ },
+ {
+  "id": "f11_frage",
+  "rolle": "jana",
+  "datei": "duell/f11_frage.mp3",
+  "text": "Wie verhindern Sie, dass unser B I P nur noch aus Influencer-Einnahmen und Energy-Drink-Steuer besteht?",
+  "schluessel": "wieverhindernsiedassunserbipnurnochausinfluencereinnahmenundenergydrinksteuerbesteht"
+ },
+ {
+  "id": "f11_nach",
+  "rolle": "tobias",
+  "datei": "duell/f11_nach.mp3",
+  "text": "Und wie finanzieren Sie das ohne neue Schulden?",
+  "schluessel": "undwiefinanzierensiedasohneneueschulden"
+ },
+ {
+  "id": "f11_a1_m",
+  "rolle": "kand_m",
+  "datei": "duell/f11_a1_m.mp3",
+  "text": "Subventionen für echte Innovation statt TikTok-Träume",
+  "schluessel": "subventionenfürechteinnovationstatttiktokträume"
+ },
+ {
+  "id": "f11_a1_w",
+  "rolle": "kand_w",
+  "datei": "duell/f11_a1_w.mp3",
+  "text": "Subventionen für echte Innovation statt TikTok-Träume",
+  "schluessel": "subventionenfürechteinnovationstatttiktokträume"
+ },
+ {
+  "id": "f11_a2_m",
+  "rolle": "kand_m",
+  "datei": "duell/f11_a2_m.mp3",
+  "text": "Ausgewogener Mix aus Förderung und freiem Markt",
+  "schluessel": "ausgewogenermixausförderungundfreiemmarkt"
+ },
+ {
+  "id": "f11_a2_w",
+  "rolle": "kand_w",
+  "datei": "duell/f11_a2_w.mp3",
+  "text": "Ausgewogener Mix aus Förderung und freiem Markt",
+  "schluessel": "ausgewogenermixausförderungundfreiemmarkt"
+ },
+ {
+  "id": "f11_a3_m",
+  "rolle": "kand_m",
+  "datei": "duell/f11_a3_m.mp3",
+  "text": "Steuern runter, dann regelt die unsichtbare Hand",
+  "schluessel": "steuernrunterdannregeltdieunsichtbarehand"
+ },
+ {
+  "id": "f11_a3_w",
+  "rolle": "kand_w",
+  "datei": "duell/f11_a3_w.mp3",
+  "text": "Steuern runter, dann regelt die unsichtbare Hand",
+  "schluessel": "steuernrunterdannregeltdieunsichtbarehand"
+ },
+ {
+  "id": "f11_a4_m",
+  "rolle": "kand_m",
+  "datei": "duell/f11_a4_m.mp3",
+  "text": "Wirtschaft ist, wenn man trotzdem lacht",
+  "schluessel": "wirtschaftistwennmantrotzdemlacht"
+ },
+ {
+  "id": "f11_a4_w",
+  "rolle": "kand_w",
+  "datei": "duell/f11_a4_w.mp3",
+  "text": "Wirtschaft ist, wenn man trotzdem lacht",
+  "schluessel": "wirtschaftistwennmantrotzdemlacht"
+ },
+ {
+  "id": "f12_frage",
+  "rolle": "tobias",
+  "datei": "duell/f12_frage.mp3",
+  "text": "Atomkraft, Windräder oder Hamsterräder im Keller – was kommt in die Steckdose?",
+  "schluessel": "atomkraftwindräderoderhamsterräderimkellerwaskommtindiesteckdose"
+ },
+ {
+  "id": "f12_nach",
+  "rolle": "jana",
+  "datei": "duell/f12_nach.mp3",
+  "text": "Was antworten Sie den Anwohnern neuer Trassen?",
+  "schluessel": "wasantwortensiedenanwohnernneuertrassen"
+ },
+ {
+  "id": "f12_a1_m",
+  "rolle": "kand_m",
+  "datei": "duell/f12_a1_m.mp3",
+  "text": "Nur Erneuerbare, sofortiger Ausstieg aus allem Fossilen",
+  "schluessel": "nurerneuerbaresofortigerausstiegausallemfossilen"
+ },
+ {
+  "id": "f12_a1_w",
+  "rolle": "kand_w",
+  "datei": "duell/f12_a1_w.mp3",
+  "text": "Nur Erneuerbare, sofortiger Ausstieg aus allem Fossilen",
+  "schluessel": "nurerneuerbaresofortigerausstiegausallemfossilen"
+ },
+ {
+  "id": "f12_a2_m",
+  "rolle": "kand_m",
+  "datei": "duell/f12_a2_m.mp3",
+  "text": "Technologieoffen: Wasserstoff, Wind, temporär auch Gas",
+  "schluessel": "technologieoffenwasserstoffwindtemporärauchgas"
+ },
+ {
+  "id": "f12_a2_w",
+  "rolle": "kand_w",
+  "datei": "duell/f12_a2_w.mp3",
+  "text": "Technologieoffen: Wasserstoff, Wind, temporär auch Gas",
+  "schluessel": "technologieoffenwasserstoffwindtemporärauchgas"
+ },
+ {
+  "id": "f12_a3_m",
+  "rolle": "kand_m",
+  "datei": "duell/f12_a3_m.mp3",
+  "text": "Kernkraft ist sauber, billig und sicher genug",
+  "schluessel": "kernkraftistsauberbilligundsichergenug"
+ },
+ {
+  "id": "f12_a3_w",
+  "rolle": "kand_w",
+  "datei": "duell/f12_a3_w.mp3",
+  "text": "Kernkraft ist sauber, billig und sicher genug",
+  "schluessel": "kernkraftistsauberbilligundsichergenug"
+ },
+ {
+  "id": "f12_a4_m",
+  "rolle": "kand_m",
+  "datei": "duell/f12_a4_m.mp3",
+  "text": "Hauptsache der Toaster funktioniert morgens",
+  "schluessel": "hauptsachedertoasterfunktioniertmorgens"
+ },
+ {
+  "id": "f12_a4_w",
+  "rolle": "kand_w",
+  "datei": "duell/f12_a4_w.mp3",
+  "text": "Hauptsache der Toaster funktioniert morgens",
+  "schluessel": "hauptsachedertoasterfunktioniertmorgens"
+ },
+ {
+  "id": "f13_frage",
+  "rolle": "jana",
+  "datei": "duell/f13_frage.mp3",
+  "text": "Wahlrecht ab 16, gratis Öffis oder Pflichtjahr – wie binden Sie die Generation Z?",
+  "schluessel": "wahlrechtab16gratisöffisoderpflichtjahrwiebindensiediegenerationz"
+ },
+ {
+  "id": "f13_nach",
+  "rolle": "tobias",
+  "datei": "duell/f13_nach.mp3",
+  "text": "Wie erreichen Sie Jugendliche ohne TikTok-Account?",
+  "schluessel": "wieerreichensiejugendlicheohnetiktokaccount"
+ },
+ {
+  "id": "f13_a1_m",
+  "rolle": "kand_m",
+  "datei": "duell/f13_a1_m.mp3",
+  "text": "Wahlrecht ab 16, kostenloser Ö P N V, Klimaveto",
+  "schluessel": "wahlrechtab16kostenloseröpnvklimaveto"
+ },
+ {
+  "id": "f13_a1_w",
+  "rolle": "kand_w",
+  "datei": "duell/f13_a1_w.mp3",
+  "text": "Wahlrecht ab 16, kostenloser Ö P N V, Klimaveto",
+  "schluessel": "wahlrechtab16kostenloseröpnvklimaveto"
+ },
+ {
+  "id": "f13_a2_m",
+  "rolle": "kand_m",
+  "datei": "duell/f13_a2_m.mp3",
+  "text": "Mehr Mitbestimmung in Schulen, digitale Verwaltunge",
+  "schluessel": "mehrmitbestimmunginschulendigitaleverwaltunge"
+ },
+ {
+  "id": "f13_a2_w",
+  "rolle": "kand_w",
+  "datei": "duell/f13_a2_w.mp3",
+  "text": "Mehr Mitbestimmung in Schulen, digitale Verwaltunge",
+  "schluessel": "mehrmitbestimmunginschulendigitaleverwaltunge"
+ },
+ {
+  "id": "f13_a3_m",
+  "rolle": "kand_m",
+  "datei": "duell/f13_a3_m.mp3",
+  "text": "Leistung fördern, Frühstart in Ausbildung belohnen",
+  "schluessel": "leistungfördernfrühstartinausbildungbelohnen"
+ },
+ {
+  "id": "f13_a3_w",
+  "rolle": "kand_w",
+  "datei": "duell/f13_a3_w.mp3",
+  "text": "Leistung fördern, Frühstart in Ausbildung belohnen",
+  "schluessel": "leistungfördernfrühstartinausbildungbelohnen"
+ },
+ {
+  "id": "f13_a4_m",
+  "rolle": "kand_m",
+  "datei": "duell/f13_a4_m.mp3",
+  "text": "Fragt doch einfach meinen Praktikanten",
+  "schluessel": "fragtdocheinfachmeinenpraktikanten"
+ },
+ {
+  "id": "f13_a4_w",
+  "rolle": "kand_w",
+  "datei": "duell/f13_a4_w.mp3",
+  "text": "Fragt doch einfach meinen Praktikanten",
+  "schluessel": "fragtdocheinfachmeinenpraktikanten"
+ },
+ {
+  "id": "f14_frage",
+  "rolle": "tobias",
+  "datei": "duell/f14_frage.mp3",
+  "text": "Bio für alle oder Massentierhaltung – wie sieht der Teller von morgen aus?",
+  "schluessel": "biofüralleodermassentierhaltungwiesiehtdertellervonmorgenaus"
+ },
+ {
+  "id": "f14_nach",
+  "rolle": "jana",
+  "datei": "duell/f14_nach.mp3",
+  "text": "Wer zahlt die Mehrkosten für die Bio-Wurst?",
+  "schluessel": "werzahltdiemehrkostenfürdiebiowurst"
+ },
+ {
+  "id": "f14_a1_m",
+  "rolle": "kand_m",
+  "datei": "duell/f14_a1_m.mp3",
+  "text": "Agrarwende jetzt: Öko-Prämie, weniger Fleischkonsum",
+  "schluessel": "agrarwendejetztökoprämiewenigerfleischkonsum"
+ },
+ {
+  "id": "f14_a1_w",
+  "rolle": "kand_w",
+  "datei": "duell/f14_a1_w.mp3",
+  "text": "Agrarwende jetzt: Öko-Prämie, weniger Fleischkonsum",
+  "schluessel": "agrarwendejetztökoprämiewenigerfleischkonsum"
+ },
+ {
+  "id": "f14_a2_m",
+  "rolle": "kand_m",
+  "datei": "duell/f14_a2_m.mp3",
+  "text": "Tierwohl-Label verpflichtend, Höfe wirtschaftlich sichern",
+  "schluessel": "tierwohllabelverpflichtendhöfewirtschaftlichsichern"
+ },
+ {
+  "id": "f14_a2_w",
+  "rolle": "kand_w",
+  "datei": "duell/f14_a2_w.mp3",
+  "text": "Tierwohl-Label verpflichtend, Höfe wirtschaftlich sichern",
+  "schluessel": "tierwohllabelverpflichtendhöfewirtschaftlichsichern"
+ },
+ {
+  "id": "f14_a3_m",
+  "rolle": "kand_m",
+  "datei": "duell/f14_a3_m.mp3",
+  "text": "Bauern kennen ihre Tiere am besten, Freiheit",
+  "schluessel": "bauernkennenihretiereambestenfreiheit"
+ },
+ {
+  "id": "f14_a3_w",
+  "rolle": "kand_w",
+  "datei": "duell/f14_a3_w.mp3",
+  "text": "Bauern kennen ihre Tiere am besten, Freiheit",
+  "schluessel": "bauernkennenihretiereambestenfreiheit"
+ },
+ {
+  "id": "f14_a4_m",
+  "rolle": "kand_m",
+  "datei": "duell/f14_a4_m.mp3",
+  "text": "Solange Ketchup draufpasst, ist mir egal",
+  "schluessel": "solangeketchupdraufpasstistmiregal"
+ },
+ {
+  "id": "f14_a4_w",
+  "rolle": "kand_w",
+  "datei": "duell/f14_a4_w.mp3",
+  "text": "Solange Ketchup draufpasst, ist mir egal",
+  "schluessel": "solangeketchupdraufpasstistmiregal"
+ },
+ {
+  "id": "f15_frage",
+  "rolle": "jana",
+  "datei": "duell/f15_frage.mp3",
+  "text": "Opernhaus sanieren oder Subkultur-Clubs retten – wo fliesst das knappe Geld hin?",
+  "schluessel": "opernhaussanierenodersubkulturclubsrettenwofliesstdasknappegeldhin"
+ },
+ {
+  "id": "f15_nach",
+  "rolle": "tobias",
+  "datei": "duell/f15_nach.mp3",
+  "text": "Wie definieren Sie 'relevante Kultur' überhaupt?",
+  "schluessel": "wiedefinierensierelevantekulturüberhaupt"
+ },
+ {
+  "id": "f15_a1_m",
+  "rolle": "kand_m",
+  "datei": "duell/f15_a1_m.mp3",
+  "text": "Freie Szene fördern, Hochkultur elitär abbauen",
+  "schluessel": "freieszenefördernhochkulturelitärabbauen"
+ },
+ {
+  "id": "f15_a1_w",
+  "rolle": "kand_w",
+  "datei": "duell/f15_a1_w.mp3",
+  "text": "Freie Szene fördern, Hochkultur elitär abbauen",
+  "schluessel": "freieszenefördernhochkulturelitärabbauen"
+ },
+ {
+  "id": "f15_a2_m",
+  "rolle": "kand_m",
+  "datei": "duell/f15_a2_m.mp3",
+  "text": "Breite Förderung: von Theater bis Techno-Club",
+  "schluessel": "breiteförderungvontheaterbistechnoclub"
+ },
+ {
+  "id": "f15_a2_w",
+  "rolle": "kand_w",
+  "datei": "duell/f15_a2_w.mp3",
+  "text": "Breite Förderung: von Theater bis Techno-Club",
+  "schluessel": "breiteförderungvontheaterbistechnoclub"
+ },
+ {
+  "id": "f15_a3_m",
+  "rolle": "kand_m",
+  "datei": "duell/f15_a3_m.mp3",
+  "text": "Kultur muss sich am Markt beweisen",
+  "schluessel": "kulturmusssichammarktbeweisen"
+ },
+ {
+  "id": "f15_a3_w",
+  "rolle": "kand_w",
+  "datei": "duell/f15_a3_w.mp3",
+  "text": "Kultur muss sich am Markt beweisen",
+  "schluessel": "kulturmusssichammarktbeweisen"
+ },
+ {
+  "id": "f15_a4_m",
+  "rolle": "kand_m",
+  "datei": "duell/f15_a4_m.mp3",
+  "text": "Ich singe lieber selbst im Chor",
+  "schluessel": "ichsingelieberselbstimchor"
+ },
+ {
+  "id": "f15_a4_w",
+  "rolle": "kand_w",
+  "datei": "duell/f15_a4_w.mp3",
+  "text": "Ich singe lieber selbst im Chor",
+  "schluessel": "ichsingelieberselbstimchor"
+ },
+ {
+  "id": "f16_frage",
+  "rolle": "tobias",
+  "datei": "duell/f16_frage.mp3",
+  "text": "Fussball-Milliarden oder Breitensport-Hallen – wo setzen Sie die Prämien?",
+  "schluessel": "fussballmilliardenoderbreitensporthallenwosetzensiedieprämien"
+ },
+ {
+  "id": "f16_nach",
+  "rolle": "jana",
+  "datei": "duell/f16_nach.mp3",
+  "text": "Was tun gegen Doping im Amateurbereich?",
+  "schluessel": "wastungegendopingimamateurbereich"
+ },
+ {
+  "id": "f16_a1_m",
+  "rolle": "kand_m",
+  "datei": "duell/f16_a1_m.mp3",
+  "text": "Vereine vor Profis, Hallen sanieren, Inklusion",
+  "schluessel": "vereinevorprofishallensaniereninklusion"
+ },
+ {
+  "id": "f16_a1_w",
+  "rolle": "kand_w",
+  "datei": "duell/f16_a1_w.mp3",
+  "text": "Vereine vor Profis, Hallen sanieren, Inklusion",
+  "schluessel": "vereinevorprofishallensaniereninklusion"
+ },
+ {
+  "id": "f16_a2_m",
+  "rolle": "kand_m",
+  "datei": "duell/f16_a2_m.mp3",
+  "text": "Spitzensport fördern, Basis nicht vernachlässigen",
+  "schluessel": "spitzensportfördernbasisnichtvernachlässigen"
+ },
+ {
+  "id": "f16_a2_w",
+  "rolle": "kand_w",
+  "datei": "duell/f16_a2_w.mp3",
+  "text": "Spitzensport fördern, Basis nicht vernachlässigen",
+  "schluessel": "spitzensportfördernbasisnichtvernachlässigen"
+ },
+ {
+  "id": "f16_a3_m",
+  "rolle": "kand_m",
+  "datei": "duell/f16_a3_m.mp3",
+  "text": "Erfolg bringt Geld, Geld bringt Medaillen",
+  "schluessel": "erfolgbringtgeldgeldbringtmedaillen"
+ },
+ {
+  "id": "f16_a3_w",
+  "rolle": "kand_w",
+  "datei": "duell/f16_a3_w.mp3",
+  "text": "Erfolg bringt Geld, Geld bringt Medaillen",
+  "schluessel": "erfolgbringtgeldgeldbringtmedaillen"
+ },
+ {
+  "id": "f16_a4_m",
+  "rolle": "kand_m",
+  "datei": "duell/f16_a4_m.mp3",
+  "text": "Ich jogge nur zum Kühlschrank",
+  "schluessel": "ichjoggenurzumkühlschrank"
+ },
+ {
+  "id": "f16_a4_w",
+  "rolle": "kand_w",
+  "datei": "duell/f16_a4_w.mp3",
+  "text": "Ich jogge nur zum Kühlschrank",
+  "schluessel": "ichjoggenurzumkühlschrank"
+ },
+ {
+  "id": "f17_frage",
+  "rolle": "jana",
+  "datei": "duell/f17_frage.mp3",
+  "text": "Vereinigte Staaten von Europa oder nur lose Wirtschaftsgemeinschaft – Ihr Vision?",
+  "schluessel": "vereinigtestaatenvoneuropaodernurlosewirtschaftsgemeinschaftihrvision"
+ },
+ {
+  "id": "f17_nach",
+  "rolle": "tobias",
+  "datei": "duell/f17_nach.mp3",
+  "text": "Wie bringen Sie Ungarn und Polen auf Linie?",
+  "schluessel": "wiebringensieungarnundpolenauflinie"
+ },
+ {
+  "id": "f17_a1_m",
+  "rolle": "kand_m",
+  "datei": "duell/f17_a1_m.mp3",
+  "text": "Föderaler Bundesstaat, gemeinsame Armee, Budget",
+  "schluessel": "föderalerbundesstaatgemeinsamearmeebudget"
+ },
+ {
+  "id": "f17_a1_w",
+  "rolle": "kand_w",
+  "datei": "duell/f17_a1_w.mp3",
+  "text": "Föderaler Bundesstaat, gemeinsame Armee, Budget",
+  "schluessel": "föderalerbundesstaatgemeinsamearmeebudget"
+ },
+ {
+  "id": "f17_a2_m",
+  "rolle": "kand_m",
+  "datei": "duell/f17_a2_m.mp3",
+  "text": "Stärkeres Parlament, aber nationale Veto-Rechte",
+  "schluessel": "stärkeresparlamentabernationalevetorechte"
+ },
+ {
+  "id": "f17_a2_w",
+  "rolle": "kand_w",
+  "datei": "duell/f17_a2_w.mp3",
+  "text": "Stärkeres Parlament, aber nationale Veto-Rechte",
+  "schluessel": "stärkeresparlamentabernationalevetorechte"
+ },
+ {
+  "id": "f17_a3_m",
+  "rolle": "kand_m",
+  "datei": "duell/f17_a3_m.mp3",
+  "text": "Europa der Vaterländer, Brüssel schrumpfen",
+  "schluessel": "europadervaterländerbrüsselschrumpfen"
+ },
+ {
+  "id": "f17_a3_w",
+  "rolle": "kand_w",
+  "datei": "duell/f17_a3_w.mp3",
+  "text": "Europa der Vaterländer, Brüssel schrumpfen",
+  "schluessel": "europadervaterländerbrüsselschrumpfen"
+ },
+ {
+  "id": "f17_a4_m",
+  "rolle": "kand_m",
+  "datei": "duell/f17_a4_m.mp3",
+  "text": "Hauptsache Roaming-Gebühren bleiben weg",
+  "schluessel": "hauptsacheroaminggebührenbleibenweg"
+ },
+ {
+  "id": "f17_a4_w",
+  "rolle": "kand_w",
+  "datei": "duell/f17_a4_w.mp3",
+  "text": "Hauptsache Roaming-Gebühren bleiben weg",
+  "schluessel": "hauptsacheroaminggebührenbleibenweg"
+ },
+ {
+  "id": "f18_frage",
+  "rolle": "tobias",
+  "datei": "duell/f18_frage.mp3",
+  "text": "Vier-Tage-Woche, Bedingungsloses Grundeinkommen oder Flexibilisierung bis zum Burnout?",
+  "schluessel": "viertagewochebedingungslosesgrundeinkommenoderflexibilisierungbiszumburnout"
+ },
+ {
+  "id": "f18_nach",
+  "rolle": "jana",
+  "datei": "duell/f18_nach.mp3",
+  "text": "Wie finanzieren Sie die Vier-Tage-Woche in der Pflege?",
+  "schluessel": "wiefinanzierensiedieviertagewocheinderpflege"
+ },
+ {
+  "id": "f18_a1_m",
+  "rolle": "kand_m",
+  "datei": "duell/f18_a1_m.mp3",
+  "text": "Vier-Tage-Woche bei vollem Lohn, B G E testen",
+  "schluessel": "viertagewochebeivollemlohnbgetesten"
+ },
+ {
+  "id": "f18_a1_w",
+  "rolle": "kand_w",
+  "datei": "duell/f18_a1_w.mp3",
+  "text": "Vier-Tage-Woche bei vollem Lohn, B G E testen",
+  "schluessel": "viertagewochebeivollemlohnbgetesten"
+ },
+ {
+  "id": "f18_a2_m",
+  "rolle": "kand_m",
+  "datei": "duell/f18_a2_m.mp3",
+  "text": "Flexible Modelle, lebenslanges Lernen fördern",
+  "schluessel": "flexiblemodellelebenslangeslernenfördern"
+ },
+ {
+  "id": "f18_a2_w",
+  "rolle": "kand_w",
+  "datei": "duell/f18_a2_w.mp3",
+  "text": "Flexible Modelle, lebenslanges Lernen fördern",
+  "schluessel": "flexiblemodellelebenslangeslernenfördern"
+ },
+ {
+  "id": "f18_a3_m",
+  "rolle": "kand_m",
+  "datei": "duell/f18_a3_m.mp3",
+  "text": "Marktwirtschaft braucht Einsatz, keine Geschenke",
+  "schluessel": "marktwirtschaftbrauchteinsatzkeinegeschenke"
+ },
+ {
+  "id": "f18_a3_w",
+  "rolle": "kand_w",
+  "datei": "duell/f18_a3_w.mp3",
+  "text": "Marktwirtschaft braucht Einsatz, keine Geschenke",
+  "schluessel": "marktwirtschaftbrauchteinsatzkeinegeschenke"
+ },
+ {
+  "id": "f18_a4_m",
+  "rolle": "kand_m",
+  "datei": "duell/f18_a4_m.mp3",
+  "text": "Arbeit ist, wenn man nicht schlafen kann",
+  "schluessel": "arbeitistwennmannichtschlafenkann"
+ },
+ {
+  "id": "f18_a4_w",
+  "rolle": "kand_w",
+  "datei": "duell/f18_a4_w.mp3",
+  "text": "Arbeit ist, wenn man nicht schlafen kann",
+  "schluessel": "arbeitistwennmannichtschlafenkann"
+ },
+ {
+  "id": "f19_frage",
+  "rolle": "jana",
+  "datei": "duell/f19_frage.mp3",
+  "text": "Streichelzoo-Verbot, Tierversuchs-Stopp oder Jagd als Naturschutz – wo ist die Grenze?",
+  "schluessel": "streichelzooverbottierversuchsstoppoderjagdalsnaturschutzwoistdiegrenze"
+ },
+ {
+  "id": "f19_nach",
+  "rolle": "tobias",
+  "datei": "duell/f19_nach.mp3",
+  "text": "Gilt Tierschutz auch für Mücken in der Nacht?",
+  "schluessel": "gilttierschutzauchfürmückenindernacht"
+ },
+ {
+  "id": "f19_a1_m",
+  "rolle": "kand_m",
+  "datei": "duell/f19_a1_m.mp3",
+  "text": "Grundrechte für Tiere, Versuche sofort verbieten",
+  "schluessel": "grundrechtefürtiereversuchesofortverbieten"
+ },
+ {
+  "id": "f19_a1_w",
+  "rolle": "kand_w",
+  "datei": "duell/f19_a1_w.mp3",
+  "text": "Grundrechte für Tiere, Versuche sofort verbieten",
+  "schluessel": "grundrechtefürtiereversuchesofortverbieten"
+ },
+ {
+  "id": "f19_a2_m",
+  "rolle": "kand_m",
+  "datei": "duell/f19_a2_m.mp3",
+  "text": "Haltungsverordnung verschärfen, Alternativen fördern",
+  "schluessel": "haltungsverordnungverschärfenalternativenfördern"
+ },
+ {
+  "id": "f19_a2_w",
+  "rolle": "kand_w",
+  "datei": "duell/f19_a2_w.mp3",
+  "text": "Haltungsverordnung verschärfen, Alternativen fördern",
+  "schluessel": "haltungsverordnungverschärfenalternativenfördern"
+ },
+ {
+  "id": "f19_a3_m",
+  "rolle": "kand_m",
+  "datei": "duell/f19_a3_m.mp3",
+  "text": "Nutztiere sind Eigentum, Jagd regelt Bestand",
+  "schluessel": "nutztieresindeigentumjagdregeltbestand"
+ },
+ {
+  "id": "f19_a3_w",
+  "rolle": "kand_w",
+  "datei": "duell/f19_a3_w.mp3",
+  "text": "Nutztiere sind Eigentum, Jagd regelt Bestand",
+  "schluessel": "nutztieresindeigentumjagdregeltbestand"
+ },
+ {
+  "id": "f19_a4_m",
+  "rolle": "kand_m",
+  "datei": "duell/f19_a4_m.mp3",
+  "text": "Mein Goldfisch wählt mich sowieso nicht",
+  "schluessel": "meingoldfischwähltmichsowiesonicht"
+ },
+ {
+  "id": "f19_a4_w",
+  "rolle": "kand_w",
+  "datei": "duell/f19_a4_w.mp3",
+  "text": "Mein Goldfisch wählt mich sowieso nicht",
+  "schluessel": "meingoldfischwähltmichsowiesonicht"
+ },
+ {
+  "id": "f20_frage",
+  "rolle": "tobias",
+  "datei": "duell/f20_frage.mp3",
+  "text": "Pflegenotstand: Mehr Lohn, mehr Personal, Roboter oder Pflege durch Angehörige zwangsverpflichtet?",
+  "schluessel": "pflegenotstandmehrlohnmehrpersonalroboteroderpflegedurchangehörigezwangsverpflichtet"
+ },
+ {
+  "id": "f20_nach",
+  "rolle": "jana",
+  "datei": "duell/f20_nach.mp3",
+  "text": "Wer zahlt die Lohnerhöhung ohne Beitragssatz-Explosion?",
+  "schluessel": "werzahltdielohnerhöhungohnebeitragssatzexplosion"
+ },
+ {
+  "id": "f20_a1_m",
+  "rolle": "kand_m",
+  "datei": "duell/f20_a1_m.mp3",
+  "text": "Personalbemessung gesetzlich, Lohn rauf, Ausbildung gratis",
+  "schluessel": "personalbemessunggesetzlichlohnraufausbildunggratis"
+ },
+ {
+  "id": "f20_a1_w",
+  "rolle": "kand_w",
+  "datei": "duell/f20_a1_w.mp3",
+  "text": "Personalbemessung gesetzlich, Lohn rauf, Ausbildung gratis",
+  "schluessel": "personalbemessunggesetzlichlohnraufausbildunggratis"
+ },
+ {
+  "id": "f20_a2_m",
+  "rolle": "kand_m",
+  "datei": "duell/f20_a2_m.mp3",
+  "text": "Technik entlastet, Zuwanderung erleichtern, Angehörige entlasten",
+  "schluessel": "technikentlastetzuwanderungerleichternangehörigeentlasten"
+ },
+ {
+  "id": "f20_a2_w",
+  "rolle": "kand_w",
+  "datei": "duell/f20_a2_w.mp3",
+  "text": "Technik entlastet, Zuwanderung erleichtern, Angehörige entlasten",
+  "schluessel": "technikentlastetzuwanderungerleichternangehörigeentlasten"
+ },
+ {
+  "id": "f20_a3_m",
+  "rolle": "kand_m",
+  "datei": "duell/f20_a3_m.mp3",
+  "text": "Privatvorsorge Pflicht, Markt regelt Angebot",
+  "schluessel": "privatvorsorgepflichtmarktregeltangebot"
+ },
+ {
+  "id": "f20_a3_w",
+  "rolle": "kand_w",
+  "datei": "duell/f20_a3_w.mp3",
+  "text": "Privatvorsorge Pflicht, Markt regelt Angebot",
+  "schluessel": "privatvorsorgepflichtmarktregeltangebot"
+ },
+ {
+  "id": "f20_a4_m",
+  "rolle": "kand_m",
+  "datei": "duell/f20_a4_m.mp3",
+  "text": "Ich pflege meinen Tamagotchi vorbildlich",
+  "schluessel": "ichpflegemeinentamagotchivorbildlich"
+ },
+ {
+  "id": "f20_a4_w",
+  "rolle": "kand_w",
+  "datei": "duell/f20_a4_w.mp3",
+  "text": "Ich pflege meinen Tamagotchi vorbildlich",
+  "schluessel": "ichpflegemeinentamagotchivorbildlich"
+ }
+]
